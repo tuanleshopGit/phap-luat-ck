@@ -14,7 +14,7 @@
 <div class="flip" id="flip" tabindex="0" role="button" aria-label="Lật thẻ">
   <div class="inner" id="inner">
     <div class="face front"><p class="lbl" id="lblF"></p><p class="q" id="q"></p><p class="hint">Chạm để lật</p></div>
-    <div class="face backf"><p class="lbl" id="lblB"></p><p class="a" id="a"></p></div>
+    <div class="face backf"><p class="lbl" id="lblB"></p><div class="a" id="a"></div></div>
   </div>
 </div>
 <div class="ctl">
@@ -42,7 +42,10 @@ function show(){$("inner").classList.remove("lat");
  $("nhoInfo").textContent="Đã nhớ "+nho.size+"/"+THE.length+" thẻ (lưu trên máy này).";
  if(!list.length){$("q").textContent="Hết thẻ trong nhóm này. Bấm \"Học lại hết\" để ôn lại.";$("a").textContent="";$("lblF").textContent="";$("pos").textContent="0/0";return}
  const c=list[i];$("lblF").textContent=G[c.g]+" · Câu hỏi";$("lblB").textContent=G[c.g]+" · Đáp án";
- $("q").textContent=c.q;$("a").innerHTML=c.a;$("pos").textContent=(i+1)+" / "+list.length}
+ $("q").textContent=c.q;
+ const dong=c.a.filter(l=>!l.startsWith("Nhớ:")).map(l=>'<li>'+l+'</li>').join("");
+ const nhoDong=c.a.filter(l=>l.startsWith("Nhớ:")).map(l=>'<div class="nho">'+l+'</div>').join("");
+ $("a").innerHTML='<ul class="dong">'+dong+'</ul>'+nhoDong+(c.m?'<div class="meo"><span>Mẹo nhớ</span>'+c.m+'</div>':'');$("pos").textContent=(i+1)+" / "+list.length}
 function lat(){$("inner").classList.toggle("lat")}
 $("flip").onclick=lat;$("flip").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();lat()}};
 $("next").onclick=()=>{if(list.length){i=(i+1)%list.length;show()}};
