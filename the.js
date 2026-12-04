@@ -63,7 +63,13 @@ const THE=[
 {g:"b3",q:"Ngân hàng, công ty bảo hiểm IPO cần thêm gì?",a:["Ngân hàng: <b>NHNN</b> chấp thuận trước","Bảo hiểm: <b>Bộ Tài chính</b> chấp thuận trước","Vì là ngành kinh doanh có điều kiện"]},
 {g:"b3",q:"Chào bán trái phiếu ra công chúng: ai thông qua phương án?",a:["Có thể chỉ cần <b>HĐQT</b>","Vì trái phiếu là <b>nợ</b>, giống đi vay ngân hàng"]},
 {g:"b3",q:"Khi nào phải chào mua công khai?",a:["Nắm từ <b>25%</b> cổ phiếu có quyền biểu quyết","Rồi mỗi lần thêm 10%: <b>35, 45, 55, 65, 75%</b>","Có CTCK làm đại lý, hồ sơ gửi UBCKNN, báo công ty mục tiêu"]},
-{g:"b3",q:"Công ty đại chúng: vốn tối thiểu đổi thế nào qua các luật?",a:["Luật CK 2006: <b>10 tỷ</b>","Luật CK 2019: <b>30 tỷ</b>","Số cổ đông vẫn <b>100</b>"]}
+{g:"b3",q:"Công ty đại chúng: vốn tối thiểu đổi thế nào qua các luật?",a:["Luật CK 2006: <b>10 tỷ</b>","Luật CK 2019: <b>30 tỷ</b>","Số cổ đông vẫn <b>100</b>"]},
+{g:"b3",q:"Chào bán thêm ra công chúng: 3 giới hạn riêng?",a:["<b>1 năm</b> liền trước có lãi, không lỗ luỹ kế","Phát hành thêm <b>≤ cổ phiếu đang lưu hành</b> (trừ có bảo lãnh phát hành)","Làm dự án: bán được <b>≥ 70%</b>, có phương án bù thiếu"]},
+{g:"b3",q:"Các mốc thời gian xét hồ sơ chào bán ra công chúng?",a:["<b>7 ngày làm việc</b>: UBCKNN yêu cầu sửa (nếu có)","<b>60 ngày</b>: công ty phải sửa xong (chào mua công khai 15 ngày)","<b>30 ngày</b> từ khi đủ hồ sơ: cấp giấy chứng nhận"]},
+{g:"b3",q:"Các mốc khi phân phối chứng khoán?",a:["Công bố bản thông báo phát hành trong <b>7 ngày</b>","NĐT đăng ký mua ít nhất <b>20 ngày</b>","Bán xong trong <b>90 ngày</b> (gia hạn ≤ 30)","Báo kết quả <b>10 ngày</b>, giao CK <b>30 ngày</b>"]},
+{g:"b3",q:"Đình chỉ và huỷ đợt chào bán?",a:["Đình chỉ tối đa <b>60 ngày</b>","Quá 60 ngày chưa sửa: <b>huỷ</b>","IPO không bán đủ 15%/100 NĐT, hoặc chào bán thêm không đủ vốn dự án: huỷ","Bị huỷ: hoàn tiền NĐT trong <b>15 ngày</b>"]},
+{g:"b3",q:"Chứng chỉ quỹ và trái phiếu ra công chúng: điều kiện số?",a:["Chứng chỉ quỹ: ≥ <b>50 tỷ</b>, có ngân hàng giám sát","Trái phiếu: vốn góp ≥ <b>30 tỷ</b>, 1 năm lãi, không nợ quá hạn <b>trên 1 năm</b>","Chào bán nhiều đợt: mỗi đợt ≤ <b>90 ngày</b>, cách nhau ≤ <b>12 tháng</b>"]},
+{g:"b3",q:"Chào mua công khai: mốc 80%?",a:["Sau chào mua nắm từ <b>80%</b> trở lên","Phải mua nốt phần cổ đông còn lại trong <b>30 ngày</b>","Công ty mục tiêu công bố trong <b>3 ngày</b>; UBCKNN trả lời <b>15 ngày</b>"]}
 ];
 // Mẹo nhớ, theo đúng thứ tự thẻ ở trên
 const MEO=[
@@ -130,6 +136,12 @@ const MEO=[
 "Ngân hàng hỏi mẹ NHNN, bảo hiểm hỏi Bộ Tài chính.",
 "Vay nợ thì HĐQT tự quyết.",
 "25 rồi cứ +10 một nấc.",
-"2006: 10 tỷ, 2019: gấp 3 thành 30 tỷ."
+"2006: 10 tỷ, 2019: gấp 3 thành 30 tỷ.",
+"Thêm 1 năm lãi, thêm không quá gấp đôi, dự án đủ 7 phần.",
+"7 hỏi – 60 sửa – 30 cấp.",
+"7 công bố, 20 đăng ký, 90 bán xong, 10 báo, 30 giao.",
+"Treo 60 ngày, không sửa thì huỷ, hoàn tiền 15.",
+"Quỹ 50 tỷ, trái phiếu 30 tỷ; nhiều đợt 90 ngày / 12 tháng.",
+"80 là gần hết, mua nốt trong 30 ngày."
 ];
 THE.forEach((t,k)=>{if(MEO[k])t.m=MEO[k]});
