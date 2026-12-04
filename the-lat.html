@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thẻ lật - Pháp luật chứng khoán</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="index.html">Tổng hợp</a><a href="the-lat.html" class="on">Thẻ lật</a><a href="can-hoi.html">Cần hỏi cô</a></nav>
+<main>
+<h1>Thẻ lật ôn tập</h1>
+<div id="chips" class="chips"></div>
+<div class="flip" id="flip" tabindex="0" role="button" aria-label="Lật thẻ">
+  <div class="inner" id="inner">
+    <div class="face front"><p class="lbl" id="lblF"></p><p class="q" id="q"></p><p class="hint">Chạm để lật</p></div>
+    <div class="face backf"><p class="lbl" id="lblB"></p><p class="a" id="a"></p></div>
+  </div>
+</div>
+<div class="ctl">
+  <button id="prev">‹ Trước</button>
+  <span id="pos"></span>
+  <button id="next">Sau ›</button>
+</div>
+<div class="ctl">
+  <button id="shuf">Trộn thẻ</button>
+  <button id="nho">Đã nhớ</button>
+  <button id="reset">Học lại hết</button>
+</div>
+<p class="note" id="nhoInfo"></p>
+</main>
+<script src="the.js"></script>
+<script>
+const G={all:"Tất cả",b1:"Buổi 1",qt:"Quản trị công ty",cd1:"Chuyên đề 1"};
+const KEY="plck-danho";
+let nho=new Set(JSON.parse(localStorage.getItem(KEY)||"[]"));
+let grp="all",list=[],i=0;
+const $=x=>document.getElementById(x);
+function build(){list=THE.map((d,k)=>({...d,k})).filter(d=>(grp==="all"||d.g===grp)&&!nho.has(d.k));if(i>=list.length)i=0}
+function chips(){$("chips").innerHTML="";for(const k in G){const n=THE.filter(d=>k==="all"||d.g===k).length;const b=document.createElement("button");b.textContent=G[k]+" ("+n+")";if(k===grp)b.className="on";b.onclick=()=>{grp=k;i=0;build();chips();show()};$("chips").appendChild(b)}}
+function show(){$("inner").classList.remove("lat");
+ $("nhoInfo").textContent="Đã nhớ "+nho.size+"/"+THE.length+" thẻ (lưu trên máy này).";
+ if(!list.length){$("q").textContent="Hết thẻ trong nhóm này. Bấm \"Học lại hết\" để ôn lại.";$("a").textContent="";$("lblF").textContent="";$("pos").textContent="0/0";return}
+ const c=list[i];$("lblF").textContent=G[c.g]+" · Câu hỏi";$("lblB").textContent=G[c.g]+" · Đáp án";
+ $("q").textContent=c.q;$("a").innerHTML=c.a;$("pos").textContent=(i+1)+" / "+list.length}
+function lat(){$("inner").classList.toggle("lat")}
+$("flip").onclick=lat;$("flip").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();lat()}};
+$("next").onclick=()=>{if(list.length){i=(i+1)%list.length;show()}};
+$("prev").onclick=()=>{if(list.length){i=(i-1+list.length)%list.length;show()}};
+$("shuf").onclick=()=>{list.sort(()=>Math.random()-.5);i=0;show()};
+$("nho").onclick=()=>{if(!list.length)return;nho.add(list[i].k);localStorage.setItem(KEY,JSON.stringify([...nho]));build();show()};
+$("reset").onclick=()=>{nho.clear();localStorage.removeItem(KEY);build();show()};
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight")$("next").click();if(e.key==="ArrowLeft")$("prev").click()});
+let sx=null;$("flip").addEventListener("touchstart",e=>sx=e.touches[0].clientX,{passive:true});
+$("flip").addEventListener("touchend",e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50){e.preventDefault();(dx<0?$("next"):$("prev")).click()}sx=null});
+build();chips();show();
+</script>
+</body>
+</html>
