@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bộ đề - Pháp luật chứng khoán</title>
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<nav><a href="index.html">Tổng hợp</a><a href="the-lat.html">Thẻ lật</a><a href="bo-de.html" class="on">Bộ đề</a><a href="can-hoi.html">Cần hỏi cô</a></nav>
+<main>
+<h1>Bộ đề trắc nghiệm</h1>
+<p class="sub">Chọn 1 đáp án. Chọn xong hiện ngay đúng/sai, lời giải và mẹo nhớ.</p>
+<div id="chips" class="chips"></div>
+<div class="ctl"><button id="tron">Trộn câu</button><button id="lam">Làm lại</button></div>
+<div class="diem" id="diem"></div>
+<div id="ds"></div>
+</main>
+<footer>Ghi chép ôn tập cá nhân. Câu có ⚠ là cô nói miệng, cần đối chiếu văn bản.</footer>
+<script src="de.js?v=4"></script>
+<script>
+const G={all:"Tất cả",b1:"Buổi 1",b2:"Buổi 2 Quản trị",b3:"Buổi 3 Chào bán",cd1:"Chuyên đề 1"};
+const $=x=>document.getElementById(x);
+let grp="all",list=[],tl={};
+function build(tron){list=DE.map((d,k)=>({...d,k})).filter(d=>grp==="all"||d.n===grp);if(tron)list.sort(()=>Math.random()-.5);tl={};ve()}
+function chips(){$("chips").innerHTML="";for(const k in G){const n=DE.filter(d=>k==="all"||d.n===k).length;const b=document.createElement("button");b.textContent=G[k]+" ("+n+")";if(k===grp)b.className="on";b.onclick=()=>{grp=k;chips();build()};$("chips").appendChild(b)}}
+function diem(){const da=Object.keys(tl).length,dung=Object.values(tl).filter(x=>x).length;$("diem").textContent="Đã làm "+da+"/"+list.length+" · Đúng "+dung+(da===list.length&&da?" · Xong! "+Math.round(dung*10/da*10)/10+" điểm":"")}
+function ve(){const ds=$("ds");ds.innerHTML="";list.forEach((c,i)=>{const el=document.createElement("div");el.className="cau";
+ el.innerHTML='<p class="hq"><small>Câu '+(i+1)+' · '+G[c.n]+'</small>'+c.q+'</p>';
+ c.c.forEach((t,j)=>{const b=document.createElement("button");b.className="lc";b.textContent="ABCD"[j]+". "+t;
+  b.onclick=()=>{if(c.k in tl)return;tl[c.k]=j===c.d;el.querySelectorAll(".lc").forEach((x,q)=>{if(q===c.d)x.classList.add("dung");else if(q===j)x.classList.add("sai")});
+   const g=document.createElement("div");g.className="giai";g.innerHTML=(j===c.d?"<b style='color:#3d8b55'>Đúng.</b> ":"<b style='color:#c0473b'>Sai.</b> Đáp án "+"ABCD"[c.d]+". ")+c.g+'<div class="meo"><span>Mẹo nhớ</span>'+c.m+'</div>';el.appendChild(g);diem()};
+  el.appendChild(b)});ds.appendChild(el)});diem()}
+$("tron").onclick=()=>build(true);$("lam").onclick=()=>build(false);
+chips();build();
+</script>
+</body>
+</html>
