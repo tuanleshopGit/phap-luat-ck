@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Thẻ lật - Pháp luật chứng khoán</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <nav><a href="index.html">Tổng hợp</a><a href="the-lat.html" class="on">Thẻ lật</a><a href="can-hoi.html">Cần hỏi cô</a></nav>
@@ -29,7 +29,7 @@
 </div>
 <p class="note" id="nhoInfo"></p>
 </main>
-<script src="the.js"></script>
+<script src="the.js?v=3"></script>
 <script>
 const G={all:"Tất cả",b1:"Buổi 1",qt:"Quản trị công ty",cd1:"Chuyên đề 1"};
 const KEY="plck-danho";
@@ -43,8 +43,8 @@ function show(){$("inner").classList.remove("lat");
  if(!list.length){$("q").textContent="Hết thẻ trong nhóm này. Bấm \"Học lại hết\" để ôn lại.";$("a").textContent="";$("lblF").textContent="";$("pos").textContent="0/0";return}
  const c=list[i];$("lblF").textContent=G[c.g]+" · Câu hỏi";$("lblB").textContent=G[c.g]+" · Đáp án";
  $("q").textContent=c.q;
- const dong=c.a.filter(l=>!l.startsWith("Nhớ:")).map(l=>'<li>'+l+'</li>').join("");
- const nhoDong=c.a.filter(l=>l.startsWith("Nhớ:")).map(l=>'<div class="nho">'+l+'</div>').join("");
+ const A=Array.isArray(c.a)?c.a:[c.a];const dong=A.filter(l=>!l.startsWith("Nhớ:")).map(l=>'<li>'+l+'</li>').join("");
+ const nhoDong=A.filter(l=>l.startsWith("Nhớ:")).map(l=>'<div class="nho">'+l+'</div>').join("");
  $("a").innerHTML='<ul class="dong">'+dong+'</ul>'+nhoDong+(c.m?'<div class="meo"><span>Mẹo nhớ</span>'+c.m+'</div>':'');$("pos").textContent=(i+1)+" / "+list.length}
 function lat(){$("inner").classList.toggle("lat")}
 $("flip").onclick=lat;$("flip").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();lat()}};
