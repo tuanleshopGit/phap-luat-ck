@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bộ đề - Pháp luật chứng khoán</title>
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
 <nav><a href="index.html">Tổng hợp</a><a href="the-lat.html">Thẻ lật</a><a href="bo-de.html" class="on">Bộ đề</a><a href="can-hoi.html">Cần hỏi cô</a></nav>
@@ -12,14 +12,14 @@
 <h1>Bộ đề trắc nghiệm</h1>
 <p class="sub">Chọn 1 đáp án. Chọn xong hiện ngay đúng/sai, lời giải và mẹo nhớ.</p>
 <div id="chips" class="chips"></div>
-<div class="ctl"><button id="tron">Trộn câu</button><button id="lam">Làm lại</button></div>
+<div class="ctl"><button id="tron">Trộn câu</button><button id="lam">Làm lại</button><button id="thu">Thi thử 40 câu</button></div>
 <div class="diem" id="diem"></div>
 <div id="ds"></div>
 </main>
 <footer>Ghi chép ôn tập cá nhân. Câu có ⚠ là cô nói miệng, cần đối chiếu văn bản.</footer>
-<script src="de.js?v=7"></script>
+<script src="de.js?v=8"></script>
 <script>
-const G={all:"Tất cả",b1:"Buổi 1",b2:"Buổi 2 Quản trị",b3:"Buổi 3 Chào bán",cd1:"Chuyên đề 1",gt:"Giáo trình (sách)",ds:"Nhận định Đúng/Sai"};
+const G={all:"Tất cả",b1:"Buổi 1",b2:"Buổi 2 Quản trị",b3:"Buổi 3 Chào bán",cd1:"Chuyên đề 1",gt:"Giáo trình (sách)",ds:"Nhận định Đúng/Sai",kt:"Đề các khoá trước"};
 const $=x=>document.getElementById(x);
 let grp="all",list=[],tl={};
 function build(tron){list=DE.map((d,k)=>({...d,k})).filter(d=>grp==="all"||d.n===grp);if(tron)list.sort(()=>Math.random()-.5);tl={};ve()}
@@ -27,11 +27,12 @@ function chips(){$("chips").innerHTML="";for(const k in G){const n=DE.filter(d=>
 function diem(){const da=Object.keys(tl).length,dung=Object.values(tl).filter(x=>x).length;$("diem").textContent="Đã làm "+da+"/"+list.length+" · Đúng "+dung+(da===list.length&&da?" · Xong! "+Math.round(dung*10/da*10)/10+" điểm":"")}
 function ve(){const ds=$("ds");ds.innerHTML="";list.forEach((c,i)=>{const el=document.createElement("div");el.className="cau";
  el.innerHTML='<p class="hq"><small>Câu '+(i+1)+' · '+G[c.n]+'</small>'+c.q+'</p>';
- c.c.forEach((t,j)=>{const b=document.createElement("button");b.className="lc";b.textContent="ABCD"[j]+". "+t;
+ c.c.forEach((t,j)=>{const b=document.createElement("button");b.className="lc";b.textContent="ABCDEF"[j]+". "+t;
   b.onclick=()=>{if(c.k in tl)return;tl[c.k]=j===c.d;el.querySelectorAll(".lc").forEach((x,q)=>{if(q===c.d)x.classList.add("dung");else if(q===j)x.classList.add("sai")});
-   const g=document.createElement("div");g.className="giai";g.innerHTML=(j===c.d?"<b style='color:#3d8b55'>Đúng.</b> ":"<b style='color:#c0473b'>Sai.</b> Đáp án "+"ABCD"[c.d]+". ")+c.g+'<div class="meo"><span>Mẹo nhớ</span>'+c.m+'</div>';el.appendChild(g);diem()};
+   const g=document.createElement("div");g.className="giai";g.innerHTML=(j===c.d?"<b style='color:#3d8b55'>Đúng.</b> ":"<b style='color:#c0473b'>Sai.</b> Đáp án "+"ABCDEF"[c.d]+". ")+c.g+(c.m?'<div class="meo"><span>Mẹo nhớ</span>'+c.m+'</div>':'');el.appendChild(g);diem()};
   el.appendChild(b)});ds.appendChild(el)});diem()}
 $("tron").onclick=()=>build(true);$("lam").onclick=()=>build(false);
+$("thu").onclick=()=>{grp="all";chips();list=DE.map((d,k)=>({...d,k})).sort(()=>Math.random()-.5).slice(0,40);tl={};ve()};
 chips();build();
 </script>
 </body>
