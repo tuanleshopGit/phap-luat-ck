@@ -69,7 +69,14 @@ const THE=[
 {g:"b3",q:"Các mốc khi phân phối chứng khoán?",a:["Công bố bản thông báo phát hành trong <b>7 ngày</b>","NĐT đăng ký mua ít nhất <b>20 ngày</b>","Bán xong trong <b>90 ngày</b> (gia hạn ≤ 30)","Báo kết quả <b>10 ngày</b>, giao CK <b>30 ngày</b>"]},
 {g:"b3",q:"Đình chỉ và huỷ đợt chào bán?",a:["Đình chỉ tối đa <b>60 ngày</b>","Quá 60 ngày chưa sửa: <b>huỷ</b>","IPO không bán đủ 15%/100 NĐT, hoặc chào bán thêm không đủ vốn dự án: huỷ","Bị huỷ: hoàn tiền NĐT trong <b>15 ngày</b>"]},
 {g:"b3",q:"Chứng chỉ quỹ và trái phiếu ra công chúng: điều kiện số?",a:["Chứng chỉ quỹ: ≥ <b>50 tỷ</b>, có ngân hàng giám sát","Trái phiếu: vốn góp ≥ <b>30 tỷ</b>, 1 năm lãi, không nợ quá hạn <b>trên 1 năm</b>","Chào bán nhiều đợt: mỗi đợt ≤ <b>90 ngày</b>, cách nhau ≤ <b>12 tháng</b>"]},
-{g:"b3",q:"Chào mua công khai: mốc 80%?",a:["Sau chào mua nắm từ <b>80%</b> trở lên","Phải mua nốt phần cổ đông còn lại trong <b>30 ngày</b>","Công ty mục tiêu công bố trong <b>3 ngày</b>; UBCKNN trả lời <b>15 ngày</b>"]}
+{g:"b3",q:"Chào mua công khai: mốc 80%?",a:["Sau chào mua nắm từ <b>80%</b> trở lên","Phải mua nốt phần cổ đông còn lại trong <b>30 ngày</b>","Công ty mục tiêu công bố trong <b>3 ngày</b>; UBCKNN trả lời <b>15 ngày</b>"]},
+{g:"gt",q:"Các mốc lịch sử TTCK Việt Nam (giáo trình)?",a:["<b>1996</b>: NĐ 75/CP lập UBCKNN", "<b>20/7/2000</b>: HOSE khai trương, REE + SAM", "<b>2004</b>: UBCKNN về Bộ Tài chính", "<b>2005</b>: TTGDCK Hà Nội; <b>2009</b>: UPCoM", "<b>2017</b>: phái sinh ở HNX"]},
+{g:"gt",q:"Các luật chứng khoán: thông qua → hiệu lực?",a:["2006: 29/6/2006 → <b>1/1/2007</b>", "Sửa đổi: 24/11/2010 → <b>1/7/2011</b>", "2019: 26/11/2019 → <b>1/1/2021</b>"]},
+{g:"gt",q:"Quỹ đầu tư CK khác công ty đầu tư CK?",a:["Quỹ: dạng <b>hợp đồng</b>, <b>không</b> pháp nhân; quỹ thành viên < 100 / đại chúng (mở, đóng)", "Công ty ĐT CK: dạng <b>công ty</b>, <b>có</b> pháp nhân; riêng lẻ ≤ <b>99</b> cổ đông"]},
+{g:"gt",q:"Nghĩa vụ ngay sau khi thành công ty đại chúng?",a:["<b>7 ngày làm việc</b>: thông báo tỷ lệ sở hữu nước ngoài tối đa", "<b>15 ngày</b>: đăng ký cổ phiếu tại VSDC", "<b>30 ngày</b>: đưa cổ phiếu vào giao dịch"]},
+{g:"gt",q:"Thành viên HĐQT độc lập: điều kiện?",a:["Sở hữu <b>dưới 1%</b> cổ phần biểu quyết", "Không làm ở công ty <b>3 năm</b> trước", "Không làm HĐQT/BKS <b>5 năm</b> trước", "Độc lập chắc chắn là không điều hành, ngược lại thì không"]},
+{g:"gt",q:"BKS: các mốc thời gian (giáo trình)?",a:["Cổ đông ≥ 5% yêu cầu: kiểm tra <b>7 ngày làm việc</b>, báo <b>15 ngày</b>", "Phát hiện vi phạm: báo HĐQT trong <b>48 giờ</b>", "Họp ≥ <b>2 lần/năm</b>, ≥ <b>2/3</b> dự"]},
+{g:"gt",q:"Mẹo các mốc \"3\" và \"5\"?",a:["<b>3</b>: HĐQT tối thiểu 3; BKS từ 3; sáng lập hạn chế 3 năm; độc lập không làm ở công ty 3 năm; kiểm toán 3 năm", "<b>5</b>: cổ đông lớn 5%; GĐ ≤ 5 năm; kiêm ≤ 5 công ty; BKS tối đa 5; độc lập không HĐQT/BKS 5 năm"]}
 ];
 // Mẹo nhớ, theo đúng thứ tự thẻ ở trên
 const MEO=[
@@ -142,6 +149,13 @@ const MEO=[
 "7 công bố, 20 đăng ký, 90 bán xong, 10 báo, 30 giao.",
 "Treo 60 ngày, không sửa thì huỷ, hoàn tiền 15.",
 "Quỹ 50 tỷ, trái phiếu 30 tỷ; nhiều đợt 90 ngày / 12 tháng.",
-"80 là gần hết, mua nốt trong 30 ngày."
+"80 là gần hết, mua nốt trong 30 ngày.",
+"96 Uỷ ban – 2000 chợ – 04 về Bộ – 05 Hà Nội – 09 UPCoM – 17 phái sinh.",
+"Thông qua năm nay, chạy năm sau.",
+"Quỹ là cái túi, công ty là người.",
+"7 – 15 – 30.",
+"Độc lập = 1 – 3 – 5.",
+"7 kiểm – 15 báo – 48 giờ vi phạm.",
+"Số 3 là người và năm, số 5 là tối đa."
 ];
 THE.forEach((t,k)=>{if(MEO[k])t.m=MEO[k]});
