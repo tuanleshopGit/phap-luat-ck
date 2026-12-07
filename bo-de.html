@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bộ đề - Pháp luật chứng khoán</title>
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <nav><a href="index.html">Tổng hợp</a><a href="the-lat.html">Thẻ lật</a><a href="bo-de.html" class="on">Bộ đề</a><a href="can-hoi.html">Cần hỏi cô</a></nav>
@@ -17,9 +17,9 @@
 <div id="ds"></div>
 </main>
 <footer>Ghi chép ôn tập cá nhân. Câu có ⚠ là cô nói miệng, cần đối chiếu văn bản.</footer>
-<script src="de.js?v=8"></script>
+<script src="de.js?v=9"></script>
 <script>
-const G={all:"Tất cả",b1:"Buổi 1",b2:"Buổi 2 Quản trị",b3:"Buổi 3 Chào bán",cd1:"Chuyên đề 1",gt:"Giáo trình (sách)",ds:"Nhận định Đúng/Sai",kt:"Đề các khoá trước"};
+const G={all:"Tất cả",b1:"Buổi 1",b2:"Buổi 2 Quản trị",b3:"Buổi 3 Chào bán",cd1:"Chuyên đề 1",gt:"Giáo trình (sách)",cb:"CĐ8 Công bố thông tin",ds:"Nhận định Đúng/Sai",kt:"Đề các khoá trước"};
 const $=x=>document.getElementById(x);
 let grp="all",list=[],tl={};
 function build(tron){list=DE.map((d,k)=>({...d,k})).filter(d=>grp==="all"||d.n===grp);if(tron)list.sort(()=>Math.random()-.5);tl={};ve()}

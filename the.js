@@ -76,7 +76,18 @@ const THE=[
 {g:"gt",q:"Nghĩa vụ ngay sau khi thành công ty đại chúng?",a:["<b>7 ngày làm việc</b>: thông báo tỷ lệ sở hữu nước ngoài tối đa", "<b>15 ngày</b>: đăng ký cổ phiếu tại VSDC", "<b>30 ngày</b>: đưa cổ phiếu vào giao dịch"]},
 {g:"gt",q:"Thành viên HĐQT độc lập: điều kiện?",a:["Sở hữu <b>dưới 1%</b> cổ phần biểu quyết", "Không làm ở công ty <b>3 năm</b> trước", "Không làm HĐQT/BKS <b>5 năm</b> trước", "Độc lập chắc chắn là không điều hành, ngược lại thì không"]},
 {g:"gt",q:"BKS: các mốc thời gian (giáo trình)?",a:["Cổ đông ≥ 5% yêu cầu: kiểm tra <b>7 ngày làm việc</b>, báo <b>15 ngày</b>", "Phát hiện vi phạm: báo HĐQT trong <b>48 giờ</b>", "Họp ≥ <b>2 lần/năm</b>, ≥ <b>2/3</b> dự"]},
-{g:"gt",q:"Mẹo các mốc \"3\" và \"5\"?",a:["<b>3</b>: HĐQT tối thiểu 3; BKS từ 3; sáng lập hạn chế 3 năm; độc lập không làm ở công ty 3 năm; kiểm toán 3 năm", "<b>5</b>: cổ đông lớn 5%; GĐ ≤ 5 năm; kiêm ≤ 5 công ty; BKS tối đa 5; độc lập không HĐQT/BKS 5 năm"]}
+{g:"gt",q:"Mẹo các mốc \"3\" và \"5\"?",a:["<b>3</b>: HĐQT tối thiểu 3; BKS từ 3; sáng lập hạn chế 3 năm; độc lập không làm ở công ty 3 năm; kiểm toán 3 năm", "<b>5</b>: cổ đông lớn 5%; GĐ ≤ 5 năm; kiêm ≤ 5 công ty; BKS tối đa 5; độc lập không HĐQT/BKS 5 năm"]},
+{g:"cb",q:"Bốn nguyên tắc công bố thông tin (CBTT)?",a:["<b>Đầy đủ + chính xác</b>: công bố cả khi bất lợi","<b>Kịp thời + liên tục</b>: công bố đồng thời mọi phương tiện","<b>Công bằng</b>: không báo trước cho vài cổ đông","<b>Quy trách nhiệm</b> cho bên công bố; có cán bộ CBTT chuyên trách"]},
+{g:"cb",q:"Phương tiện CBTT: ai dùng phương tiện nào?",a:["Công ty đại chúng, tổ chức phát hành, tổ chức kinh doanh CK: <b>website của mình + hệ thống CBTT của UBCKNN</b>","Tổ chức niêm yết / đăng ký giao dịch, quỹ đại chúng niêm yết: thêm <b>website Sở GDCK</b>","Ngày nghỉ, lễ: công bố trên website mình, bổ sung <b>ngày làm việc liền sau</b>","Đổi website: báo UBCKNN, Sở trong <b>3 ngày làm việc</b>"]},
+{g:"cb",q:"CBTT định kỳ của công ty đại chúng: báo cáo tài chính năm, báo cáo thường niên?",a:["BCTC năm kiểm toán: chậm nhất <b>10 ngày</b> sau khi kiểm toán ký, không quá <b>90 ngày</b> từ hết năm tài chính (bỏ gia hạn)","Báo cáo thường niên: sau BCTC <b>20 ngày</b>, không quá <b>110 ngày</b> (cũ 120)","Báo cáo quản trị: <b>30 ngày</b> sau 6 tháng đầu năm và sau hết năm","Nhớ: <b>10 – 90 – 20 – 110 – 30</b>"]},
+{g:"cb",q:"Công bố họp ĐHĐCĐ: trước mấy ngày?",a:["Tối thiểu <b>21 ngày</b> trước ngày khai mạc (cũ 10 ngày)","Nếu điều lệ quy định dài hơn thì theo điều lệ","Kèm đường dẫn toàn bộ tài liệu họp: thư mời, chương trình, phiếu biểu quyết, dự thảo nghị quyết"]},
+{g:"cb",q:"CBTT bất thường: thời hạn và một số sự kiện điển hình?",a:["Trong vòng <b>24 giờ</b> kể từ khi xảy ra","Tài khoản ngân hàng bị phong toả","Thay đổi đăng ký doanh nghiệp, bị thu hồi giấy phép","Nghị quyết ĐHĐCĐ bất thường; quyết định cổ tức, tách gộp cổ phiếu","Mua bán tài sản, giao dịch giá trị <b>&gt; 15%</b> tổng tài sản","Bị khởi tố, bản án có hiệu lực, toà thụ lý phá sản","Tin đồn ảnh hưởng giá CK: phải <b>xác nhận hoặc đính chính</b>"]},
+{g:"cb",q:"CBTT theo yêu cầu?",a:["Trong <b>24 giờ</b> kể từ khi nhận yêu cầu của UBCKNN hoặc Sở GDCK","Khi có sự kiện ảnh hưởng nghiêm trọng lợi ích nhà đầu tư hoặc tin ảnh hưởng lớn tới giá CK","Nội dung: sự kiện, nguyên nhân, đánh giá tính xác thực, giải pháp khắc phục"]},
+{g:"cb",q:"Công ty đại chúng quy mô lớn: bắt đầu từ mức nào, khác gì?",a:["Vốn góp chủ sở hữu từ <b>120 tỷ</b> trở lên (BCTC năm kiểm toán gần nhất)","Thêm <b>BCTC bán niên soát xét</b>: 5 ngày sau khi kiểm toán ký, tối đa <b>45 ngày</b> (công ty mẹ <b>60 ngày</b>)","<b>BCTC quý</b>: <b>20 ngày</b> sau quý (công ty mẹ <b>30 ngày</b>)","Giải trình khi lợi nhuận sau thuế đổi <b>≥ 10%</b> so cùng kỳ, hoặc lãi thành lỗ; chênh trước/sau kiểm toán <b>≥ 5%</b>","Bất thường thêm: giao dịch <b>≥ 10%</b> tổng tài sản; góp vốn <b>≥ 50%</b> vốn điều lệ của tổ chức khác"]},
+{g:"cb",q:"Cổ đông lớn (≥ 5%) phải công bố khi nào?",a:["Thành cổ đông lớn hoặc không còn: báo trong <b>5 ngày làm việc</b>","Đang là cổ đông lớn mà thay đổi qua mỗi ngưỡng <b>1%</b>: cũng <b>5 ngày làm việc</b>","Công ty đại chúng đăng lên website trong <b>3 ngày làm việc</b> sau khi nhận báo cáo","Không áp dụng khi tỷ lệ đổi do công ty mua lại cổ phiếu hoặc phát hành thêm","Nhóm người có liên quan cộng dồn"]},
+{g:"cb",q:"Người nội bộ giao dịch: khi nào phải báo trước?",a:["Giá trị dự kiến trong ngày <b>≥ 50 triệu</b> hoặc trong tháng <b>≥ 200 triệu</b> (tính theo mệnh giá)","Báo trước tối thiểu <b>3 ngày làm việc</b>","Giao dịch xong trong <b>30 ngày</b> kể từ ngày đăng ký","Không được vừa mua vừa bán trong cùng 1 đợt","Báo kết quả trong <b>5 ngày làm việc</b> sau khi xong","Công ty chứng khoán bán giải chấp của người nội bộ: <b>không phải</b> báo trước"]},
+{g:"cb",q:"Cổ đông sáng lập đang bị hạn chế chuyển nhượng muốn bán?",a:["Báo UBCKNN, Sở, VSD, công ty tối thiểu <b>3 ngày làm việc</b> trước","Chuyển cho người không phải cổ đông sáng lập: gửi thêm <b>nghị quyết ĐHĐCĐ</b>","Báo kết quả trong <b>5 ngày làm việc</b>","Công ty đăng website trong <b>3 ngày làm việc</b>"]},
+{g:"cb",q:"Tổ chức phát hành trái phiếu doanh nghiệp ra công chúng phải CBTT gì?",a:["Định kỳ: BCTC năm kiểm toán, báo cáo thường niên, nghị quyết ĐHĐCĐ, tới khi thanh toán xong trái phiếu","Huy động cho dự án: báo cáo sử dụng vốn kiểm toán; <b>6 tháng</b> công bố tiến độ trong <b>5 ngày làm việc</b>","Thanh toán gốc, lãi: <b>30 ngày</b> sau 6 tháng đầu năm và hết năm","Trái phiếu chuyển đổi không bắt buộc: thư từng trái chủ, công bố trước <b>1 tháng</b>"]}
 ];
 // Mẹo nhớ, theo đúng thứ tự thẻ ở trên
 const MEO=[
@@ -156,6 +167,17 @@ const MEO=[
 "7 – 15 – 30.",
 "Độc lập = 1 – 3 – 5.",
 "7 kiểm – 15 báo – 48 giờ vi phạm.",
-"Số 3 là người và năm, số 5 là tối đa."
+"Số 3 là người và năm, số 5 là tối đa.",
+"Đủ – Kịp – Đều – Chịu.",
+"2 cái cho thường, 3 cái cho niêm yết.",
+"90 cho sổ, 110 cho sách.",
+"21 – ba tuần.",
+"24 giờ – 15% tài sản.",
+"Có người hỏi thì 24 giờ trả lời.",
+"120 tỷ – 20/30 ngày quý – 45/60 ngày bán niên – 10%.",
+"5 – 1% – 5 ngày – 3 ngày.",
+"50 ngày – 200 tháng; 3 trước, 30 làm, 5 sau.",
+"3 trước – 5 sau.",
+"6 tháng – 5 ngày làm việc; 30 ngày gốc lãi."
 ];
 THE.forEach((t,k)=>{if(MEO[k])t.m=MEO[k]});
