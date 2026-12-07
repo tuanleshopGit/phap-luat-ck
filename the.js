@@ -87,7 +87,14 @@ const THE=[
 {g:"cb",q:"Cổ đông lớn (≥ 5%) phải công bố khi nào?",a:["Thành cổ đông lớn hoặc không còn: báo trong <b>5 ngày làm việc</b>","Đang là cổ đông lớn mà thay đổi qua mỗi ngưỡng <b>1%</b>: cũng <b>5 ngày làm việc</b>","Công ty đại chúng đăng lên website trong <b>3 ngày làm việc</b> sau khi nhận báo cáo","Không áp dụng khi tỷ lệ đổi do công ty mua lại cổ phiếu hoặc phát hành thêm","Nhóm người có liên quan cộng dồn"]},
 {g:"cb",q:"Người nội bộ giao dịch: khi nào phải báo trước?",a:["Giá trị dự kiến trong ngày <b>≥ 50 triệu</b> hoặc trong tháng <b>≥ 200 triệu</b> (tính theo mệnh giá)","Báo trước tối thiểu <b>3 ngày làm việc</b>","Giao dịch xong trong <b>30 ngày</b> kể từ ngày đăng ký","Không được vừa mua vừa bán trong cùng 1 đợt","Báo kết quả trong <b>5 ngày làm việc</b> sau khi xong","Công ty chứng khoán bán giải chấp của người nội bộ: <b>không phải</b> báo trước"]},
 {g:"cb",q:"Cổ đông sáng lập đang bị hạn chế chuyển nhượng muốn bán?",a:["Báo UBCKNN, Sở, VSD, công ty tối thiểu <b>3 ngày làm việc</b> trước","Chuyển cho người không phải cổ đông sáng lập: gửi thêm <b>nghị quyết ĐHĐCĐ</b>","Báo kết quả trong <b>5 ngày làm việc</b>","Công ty đăng website trong <b>3 ngày làm việc</b>"]},
-{g:"cb",q:"Tổ chức phát hành trái phiếu doanh nghiệp ra công chúng phải CBTT gì?",a:["Định kỳ: BCTC năm kiểm toán, báo cáo thường niên, nghị quyết ĐHĐCĐ, tới khi thanh toán xong trái phiếu","Huy động cho dự án: báo cáo sử dụng vốn kiểm toán; <b>6 tháng</b> công bố tiến độ trong <b>5 ngày làm việc</b>","Thanh toán gốc, lãi: <b>30 ngày</b> sau 6 tháng đầu năm và hết năm","Trái phiếu chuyển đổi không bắt buộc: thư từng trái chủ, công bố trước <b>1 tháng</b>"]}
+{g:"cb",q:"Tổ chức phát hành trái phiếu doanh nghiệp ra công chúng phải CBTT gì?",a:["Định kỳ: BCTC năm kiểm toán, báo cáo thường niên, nghị quyết ĐHĐCĐ, tới khi thanh toán xong trái phiếu","Huy động cho dự án: báo cáo sử dụng vốn kiểm toán; <b>6 tháng</b> công bố tiến độ trong <b>5 ngày làm việc</b>","Thanh toán gốc, lãi: <b>30 ngày</b> sau 6 tháng đầu năm và hết năm","Trái phiếu chuyển đổi không bắt buộc: thư từng trái chủ, công bố trước <b>1 tháng</b>"]},
+{g:"b4",q:"Vốn tối thiểu từng nghiệp vụ của CTCK?",a:["Tư vấn đầu tư <b>10 tỷ</b>", "Môi giới <b>25 tỷ</b>", "Tự doanh <b>50 tỷ</b>", "Bảo lãnh phát hành <b>165 tỷ</b>", "Nhớ: <b>10 – 25 – 50 – 165</b>, đủ 4 là <b>250</b>"]},
+{g:"b4",q:"Muốn làm bảo lãnh phát hành thì CTCK phải có nghiệp vụ gì trước?",a:["Phải có <b>tự doanh</b>", "Muốn tự doanh lại phải có <b>môi giới</b>", "Vốn cộng dồn: 25 + 50 + 165 = <b>240 tỷ</b>"]},
+{g:"b4",q:"CTCK được tổ chức theo loại hình nào, mỗi nghiệp vụ cần mấy người có chứng chỉ?",a:["<b>CTCP</b> hoặc <b>công ty TNHH</b>", "Tối thiểu <b>3 người</b> có chứng chỉ / nghiệp vụ"]},
+{g:"b4",q:"Các chỉ tiêu an toàn tài chính của CTCK?",a:["Nợ / vốn chủ sở hữu <b>≤ 5 lần</b>", "Nợ ngắn hạn ≤ tài sản ngắn hạn", "Tỷ lệ vốn khả dụng <b>≥ 180%</b>"]},
+{g:"b4",q:"Trần đầu tư của CTCK?",a:["Trái phiếu DN: <b>70%</b> vốn chủ sở hữu", "Cổ phiếu, vốn góp, dự án: <b>70%</b>, riêng phần chưa niêm yết <b>20%</b>", "BĐS: <b>50%</b> tổng tài sản", "CTCK khác: <b>5%</b> vốn điều lệ; quỹ đóng: <b>15%</b>"]},
+{g:"b4",q:"Hạn mức và trường hợp cấm bảo lãnh phát hành?",a:["Tổng giá trị ≤ <b>100%</b> vốn chủ sở hữu và ≤ <b>15 lần</b> vốn lưu động thuần", "Cấm khi nắm từ <b>10%</b> vốn TCPH", "Cấm khi cùng một người nắm từ <b>30%</b> vốn cả hai bên"]},
+{g:"b4",q:"Khi tư vấn đầu tư, CTCK phải thu thập gì và không được làm gì?",a:["5 thông tin: tài chính, thu nhập, mục tiêu, khả năng chịu rủi ro, kinh nghiệm", "Không bảo đảm kết quả (trừ CK thu nhập cố định)", "Không đưa tin sai, phân tích thiếu logic, tư vấn không hợp khách"]}
 ];
 // Mẹo nhớ, theo đúng thứ tự thẻ ở trên
 const MEO=[
@@ -178,6 +185,13 @@ const MEO=[
 "5 – 1% – 5 ngày – 3 ngày.",
 "50 ngày – 200 tháng; 3 trước, 30 làm, 5 sau.",
 "3 trước – 5 sau.",
-"6 tháng – 5 ngày làm việc; 30 ngày gốc lãi."
+"6 tháng – 5 ngày làm việc; 30 ngày gốc lãi.",
+"Cộng dồn 10 + 25 + 50 + 165 = 250.",
+"Leo thang: môi giới → tự doanh → bảo lãnh.",
+"Hai loại hình, ba người.",
+"Nợ 5 lần, khả dụng 180.",
+"70 – 20 – 50 – 5 – 15.",
+"100 – 15 – 10 – 30.",
+"Hỏi đủ 5, hứa số 0."
 ];
 THE.forEach((t,k)=>{if(MEO[k])t.m=MEO[k]});
