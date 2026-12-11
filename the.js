@@ -94,7 +94,19 @@ const THE=[
 {g:"b4",q:"Các chỉ tiêu an toàn tài chính của CTCK?",a:["Nợ / vốn chủ sở hữu <b>≤ 5 lần</b>", "Nợ ngắn hạn ≤ tài sản ngắn hạn", "Tỷ lệ vốn khả dụng <b>≥ 180%</b>"]},
 {g:"b4",q:"Trần đầu tư của CTCK?",a:["Trái phiếu DN: <b>70%</b> vốn chủ sở hữu", "Cổ phiếu, vốn góp, dự án: <b>70%</b>, riêng phần chưa niêm yết <b>20%</b>", "BĐS: <b>50%</b> tổng tài sản", "CTCK khác: <b>5%</b> vốn điều lệ; quỹ đóng: <b>15%</b>"]},
 {g:"b4",q:"Hạn mức và trường hợp cấm bảo lãnh phát hành?",a:["Tổng giá trị ≤ <b>100%</b> vốn chủ sở hữu và ≤ <b>15 lần</b> vốn lưu động thuần", "Cấm khi nắm từ <b>10%</b> vốn TCPH", "Cấm khi cùng một người nắm từ <b>30%</b> vốn cả hai bên"]},
-{g:"b4",q:"Khi tư vấn đầu tư, CTCK phải thu thập gì và không được làm gì?",a:["5 thông tin: tài chính, thu nhập, mục tiêu, khả năng chịu rủi ro, kinh nghiệm", "Không bảo đảm kết quả (trừ CK thu nhập cố định)", "Không đưa tin sai, phân tích thiếu logic, tư vấn không hợp khách"]}
+{g:"b4",q:"Khi tư vấn đầu tư, CTCK phải thu thập gì và không được làm gì?",a:["5 thông tin: tài chính, thu nhập, mục tiêu, khả năng chịu rủi ro, kinh nghiệm", "Không bảo đảm kết quả (trừ CK thu nhập cố định)", "Không đưa tin sai, phân tích thiếu logic, tư vấn không hợp khách"]},
+{g:"b5",q:"Từ 2027 HOSE và HNX làm gì?",a:["<b>HOSE</b>: duy nhất nơi <b>niêm yết</b> (chuyển HNX → HOSE xong <b>28/12/2026</b>)", "<b>HNX</b>: UPCoM, TPDN riêng lẻ, TPCP, <b>phái sinh</b>, tín chỉ carbon", "Cả hai là con 100% của <b>SGDCK Việt Nam</b> (100% vốn nhà nước, Thủ tướng lập)"]},
+{g:"b5",q:"UPCoM: gọi đúng là gì? Ai được vận hành thị trường giao dịch CK?",a:["UPCoM là <b>đăng ký giao dịch</b>, KHÔNG nói \"niêm yết trên UPCoM\"", "Đăng ký CTĐC xong là tự động lên UPCoM", "<b>Điều 42 LCK</b>: chỉ <b>Sở giao dịch</b> được tổ chức, vận hành; sàn khác là trái luật"]},
+{g:"b5",q:"Quyền của Sở giao dịch với thành viên và chứng khoán?",a:["Ban hành <b>quy chế</b>, phải <b>UBCKNN chấp thuận</b> (không phải pháp luật nhưng bắt buộc)", "Tạm ngừng, đình chỉ <b>1 hoặc một số mã</b> khi biến động bất thường", "Xử lý thành viên: cảnh cáo, khiển trách, tạm ngừng, đình chỉ, nặng nhất <b>chấm dứt tư cách thành viên</b>", "Không phạt hành chính (UBCK), không xử hình sự", "Nhớ: TGĐ Sở do <b>Bộ trưởng BTC</b> bổ nhiệm"]},
+{g:"b5",q:"Thành viên giao dịch và thành viên giao dịch đặc biệt?",a:["Thành viên giao dịch: <b>CTCK có môi giới</b>, phục vụ NĐT", "Đặc biệt: <b>NHTM, chi nhánh NH nước ngoài</b>, giao dịch <b>cho chính mình</b> (vd. TPCP)", "Thành viên VN không sở hữu, không vận hành Sở"]},
+{g:"b5",q:"Khi nào UBCKNN tạm ngừng, đình chỉ giao dịch cả Sở?",a:["Chiến tranh, thiên tai, biến động lớn kinh tế", "Sự cố hệ thống, bất khả kháng khác", "Cần bảo vệ NĐT, an toàn thị trường", "VN chưa ngừng ngày nào (kể cả COVID)"]},
+{g:"b5",q:"Nguyên tắc khớp lệnh và phương thức giao dịch?",a:["Liên tục: ưu tiên <b>giá → thời gian → khối lượng</b>", "ATO, ATC: ra <b>1 giá</b>, giá có <b>khối lượng khớp lớn nhất</b>", "2 phương thức: <b>khớp lệnh</b> (không biết đối tác) và <b>thoả thuận</b> (biết đối tác, khối lượng lớn)", "Tặng cho, thừa kế, góp vốn, sáp nhập...: <b>ngoài hệ thống qua VSDC</b> (TT 145 thay TT 119 ⚠)"]},
+{g:"b5",q:"Phái sinh hiện có gì?",a:["Chỉ <b>2 HĐ tương lai</b>: chỉ số <b>VN30</b> và <b>trái phiếu chính phủ</b>", "Chưa có HĐTL cổ phiếu đơn lẻ, chưa có quyền chọn", "Thanh toán qua <b>CCP tại VSDC</b>"]},
+{g:"b5",q:"Điều kiện niêm yết cổ phiếu (lời cô)?",a:["Vốn đã góp <b>≥ 30 tỷ</b> ⚠ (cần tra, đề cũ có HOSE 80 tỷ)", "Đã giao dịch <b>UPCoM ≥ 2 năm</b>, trừ vừa IPO", "<b>ROE ≥ 5%</b>, <b>2 năm liền trước có lãi</b>, không lỗ luỹ kế, không nợ quá hạn > 1 năm", "Bắt buộc <b>CTCK tư vấn</b> hồ sơ", "Sau IPO: nộp hồ sơ niêm yết trong <b>30 ngày</b>"]},
+{g:"b5",q:"Người nội bộ công ty mới niêm yết bị hạn chế chuyển nhượng thế nào?",a:["Chủ tịch, HĐQT, BKS, TGĐ, Phó TGĐ, KTT...", "Giữ <b>100%</b> trong <b>6 tháng</b> đầu", "Giữ <b>50%</b> trong <b>6 tháng</b> tiếp", "Nhớ: chống \"ve sầu thoát xác\""]},
+{g:"b5",q:"NĐT nước ngoài: room và quy định mới khi nâng hạng?",a:["Room tối đa <b>100%</b>, trừ luật chuyên ngành (ngân hàng <b>30%</b>) và điều ước quốc tế", "DN <b>không được tự hạ room</b> thấp hơn mức luật cho", "<b>No pre-funding</b>: chỉ <b>tổ chức nước ngoài</b>, tiền có vào sáng T+2, thiếu thì CTCK ứng", "NĐT nước ngoài <b>không được margin</b>"]},
+{g:"b5",q:"Margin, bán khống, giao dịch trong ngày?",a:["Margin: vay CTCK để mua, tối đa <b>50%</b> ⚠, chỉ CK <b>niêm yết</b> trong danh mục Sở; <b>UPCoM không margin</b>", "Bán khống có bảo đảm: vay CK để bán; TT 120 có nhưng <b>chưa triển khai</b>", "Giao dịch trong ngày (\"T+0\"): bán và mua lại cùng mã cùng lượng; <b>chưa triển khai</b>", "Tạo lập thị trường: <b>tự nguyện</b> ký với Sở, VN chưa chạy"]},
+{g:"b5",q:"Chu kỳ thanh toán?",a:["TPDN riêng lẻ: <b>T+0</b>", "Trái phiếu chính phủ: <b>T+1</b>", "Cổ phiếu: <b>T+2</b>", "Phải đủ tiền, đủ CK trước khi đặt lệnh; lỗi thì sửa qua tự doanh CTCK, vay SBL hoặc Quỹ hỗ trợ thanh toán"]}
 ];
 // Mẹo nhớ, theo đúng thứ tự thẻ ở trên
 const MEO=[
@@ -192,6 +204,18 @@ const MEO=[
 "Nợ 5 lần, khả dụng 180.",
 "70 – 20 – 50 – 5 – 15.",
 "100 – 15 – 10 – 30.",
-"Hỏi đủ 5, hứa số 0."
+"Hỏi đủ 5, hứa số 0.",
+"HOSE niêm, HNX còn lại.",
+"UPCoM đăng ký, Sở độc quyền.",
+"Sở ngừng mã, UBCK ngừng cả Sở.",
+"Đặc biệt = ngân hàng tự mua.",
+"Chiến – Thiên – Kinh – Sự cố.",
+"Giá – Giờ – Lượng.",
+"VN30 + TPCP.",
+"30 – 2 – 5 – 2 – 30.",
+"Trăm sáu, năm sáu.",
+"100 chung, 30 ngân hàng, tổ chức không cần tiền trước.",
+"Margin chạy, khống và T+0 chưa.",
+"Riêng lẻ 0, Chính phủ 1, cổ phiếu 2."
 ];
 THE.forEach((t,k)=>{if(MEO[k])t.m=MEO[k]});
