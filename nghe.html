@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nghe ôn - Pháp luật chứng khoán</title>
+<link rel="stylesheet" href="style.css?v=11">
+<style>
+main{padding-bottom:190px}
+.may{position:fixed;left:0;right:0;bottom:0;background:#14324a;color:#fff;padding:10px 14px calc(12px + env(safe-area-inset-bottom));z-index:6}
+.may>div{max-width:760px;margin:0 auto}
+.tt{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:#cfe0ee}
+.may input{width:100%;margin:8px 0;accent-color:#e0a526}
+.nut{display:flex;gap:8px;justify-content:center}
+.nut button{flex:1;min-height:48px;padding:6px 4px;border-color:#3b5a73;background:#1d4562;color:#fff}
+.nut #play{flex:1.6;background:#e0a526;border-color:#e0a526;color:#14324a;font-weight:700}
+.nut button.on{background:#fff;color:#14324a}
+.dang .q{font-size:20px}
+.dang .cho{margin:14px 0 0;color:#8a5a00;font-weight:600}
+.ds button{display:block;width:100%;text-align:left;margin:0 0 6px;line-height:1.45}
+.ds button.on{background:#14324a}
+:focus-visible{outline:3px solid #e0a526;outline-offset:2px}
+</style>
+</head>
+<body>
+<nav><a href="index.html">Tổng hợp</a><a href="nghe.html" class="on">Nghe ôn</a><a href="the-lat.html">Thẻ lật</a><a href="bo-de.html">Bộ đề</a><a href="can-hoi.html">Cần hỏi cô</a></nav>
+<main>
+<h1 id="ten"></h1>
+<p class="sub">Nghe câu hỏi, có 5 giây tự trả lời, rồi nghe đáp án và mẹo nhớ. Tắt màn hình vẫn nghe được.</p>
+<div class="box dang"><p class="lbl" id="lbl"></p><p class="q" id="q"></p><div id="dap"></div></div>
+<h2>Chọn câu để nghe</h2>
+<div class="ds" id="ds"></div>
+<p class="note">Dấu ⚠ là mốc ghi theo lời giảng, cần đối chiếu văn bản. <a id="tai" download>Tải MP3 về máy</a></p>
+</main>
+<div class="may"><div>
+<div class="tt"><span id="vt"></span><span id="tg"></span></div>
+<input id="keo" type="range" min="0" step="0.1" value="0" aria-label="Tua">
+<div class="nut"><button id="truoc">‹ Câu trước</button><button id="play">Nghe</button><button id="sau">Câu sau ›</button></div>
+<div class="nut" style="margin-top:8px"><button id="lap" aria-pressed="false">Lặp câu này</button><button id="td">Tốc độ 1×</button></div>
+</div></div>
+<audio id="au" preload="metadata"></audio>
+<script src="nghe/bai-01.js?v=1"></script>
+<script>
+const $=x=>document.getElementById(x),B=BAI[0],C=B.cau,au=$("au"),N=C.length,KEY="plck-nghe-"+B.ma;
+const hetCau=k=>k<N-1?C[k+1].b:B.ket;
+const mm=s=>Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0");
+let lap=-1,cu="";
+au.src="nghe/"+B.ma+".mp3?v=1";$("tai").href="nghe/"+B.ma+".mp3";$("ten").textContent=B.ten;$("keo").max=B.dai;
+C.forEach((c,k)=>{const b=document.createElement("button");b.textContent=(k+1)+". "+c.q;b.onclick=()=>toi(k,true);$("ds").appendChild(b)});
+// -1 = lời mở đầu, N = phần nhắc lại con số
+const dangO=t=>{if(t>=B.ket)return N;let k=-1;C.forEach((c,i)=>{if(t>=c.b-.05)k=i});return k};
+function toi(k,phat){k=Math.max(0,Math.min(N,k));if(lap>=0){if(k<N)lap=k;else boLap()}au.currentTime=k<N?C[k].b:B.ket;if(phat)au.play();ve()}
+function boLap(){lap=-1;$("lap").className="";$("lap").setAttribute("aria-pressed","false")}
+function ve(){const t=au.currentTime,k=dangO(t),c=C[k],pha=!c?"":t<c.ch?"hoi":t<c.d?"cho":"dap";
+ $("tg").textContent=mm(t)+" / "+mm(B.dai);$("keo").value=t;
+ if(cu===k+pha)return;cu=k+pha;
+ $("vt").textContent=c?"Câu "+(k+1)+"/"+N:k<0?"Mở đầu":"Nhắc lại con số";
+ $("lbl").textContent=c?"Câu "+(k+1):"";
+ $("q").textContent=c?c.q:k<0?"Bấm Nghe để bắt đầu 15 câu.":"Nghe lại nhanh các con số cần thuộc.";
+ $("dap").innerHTML=pha==="cho"?'<p class="cho">Tới lượt Sếp trả lời…</p>':pha==="dap"?'<ul class="dong">'+c.a.map(x=>"<li>"+x+"</li>").join("")+'</ul><div class="meo"><span>Mẹo nhớ</span>'+c.m+"</div>":"";
+ [...$("ds").children].forEach((b,i)=>b.className=i===k?"on":"");
+ if("mediaSession"in navigator)navigator.mediaSession.metadata=new MediaMetadata({title:c?"Câu "+(k+1)+"/"+N:B.ten,artist:B.ten,album:"Ôn luật chứng khoán"})}
+au.ontimeupdate=()=>{if(lap>=0&&!au.seeking&&au.currentTime>=hetCau(lap)-.35)au.currentTime=C[lap].b;ve();localStorage.setItem(KEY,au.currentTime)};
+au.onplay=()=>$("play").textContent="Dừng";au.onpause=()=>$("play").textContent="Nghe";
+au.onended=()=>localStorage.removeItem(KEY);
+au.onerror=()=>{$("vt").textContent="Không tải được âm thanh, kiểm tra mạng rồi mở lại trang"};
+au.onloadedmetadata=()=>{const t=+localStorage.getItem(KEY)||0;if(t>1&&t<B.dai-2&&au.currentTime<1)au.currentTime=t;ve()};
+$("play").onclick=()=>au.paused?au.play():au.pause();
+$("keo").oninput=()=>{if(lap>=0)boLap();au.currentTime=+$("keo").value;ve()};
+const truoc=()=>{const k=dangO(au.currentTime);toi(k>=0&&k<N&&au.currentTime-C[k].b>3?k:k-1,true)},sau=()=>toi(dangO(au.currentTime)+1,true);
+$("truoc").onclick=truoc;$("sau").onclick=sau;
+$("lap").onclick=()=>{if(lap>=0)return boLap();const k=dangO(au.currentTime);if(k>=N)return;lap=Math.max(0,k);$("lap").className="on";$("lap").setAttribute("aria-pressed","true")};
+const TD=[1,1.15,1.3,.85];let td=0;$("td").onclick=()=>{td=(td+1)%TD.length;au.playbackRate=TD[td];$("td").textContent="Tốc độ "+String(TD[td]).replace(".",",")+"×"};
+if("mediaSession"in navigator){const h=(a,f)=>{try{navigator.mediaSession.setActionHandler(a,f)}catch(e){}};h("play",()=>au.play());h("pause",()=>au.pause());h("previoustrack",truoc);h("nexttrack",sau)}
+ve();
+</script>
+</body>
+</html>
