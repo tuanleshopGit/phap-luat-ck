@@ -106,7 +106,19 @@ const THE=[
 {g:"b5",q:"Người nội bộ công ty mới niêm yết bị hạn chế chuyển nhượng thế nào?",a:["Chủ tịch, HĐQT, BKS, TGĐ, Phó TGĐ, KTT...", "Giữ <b>100%</b> trong <b>6 tháng</b> đầu", "Giữ <b>50%</b> trong <b>6 tháng</b> tiếp", "Nhớ: chống \"ve sầu thoát xác\""]},
 {g:"b5",q:"NĐT nước ngoài: room và quy định mới khi nâng hạng?",a:["Room tối đa <b>100%</b>, trừ luật chuyên ngành (ngân hàng <b>30%</b>) và điều ước quốc tế", "DN <b>không được tự hạ room</b> thấp hơn mức luật cho", "<b>No pre-funding</b>: chỉ <b>tổ chức nước ngoài</b>, tiền có vào sáng T+2, thiếu thì CTCK ứng", "NĐT nước ngoài <b>không được margin</b>"]},
 {g:"b5",q:"Margin, bán khống, giao dịch trong ngày?",a:["Margin: vay CTCK để mua, tối đa <b>50%</b> ⚠, chỉ CK <b>niêm yết</b> trong danh mục Sở; <b>UPCoM không margin</b>", "Bán khống có bảo đảm: vay CK để bán; TT 120 có nhưng <b>chưa triển khai</b>", "Giao dịch trong ngày (\"T+0\"): bán và mua lại cùng mã cùng lượng; <b>chưa triển khai</b>", "Tạo lập thị trường: <b>tự nguyện</b> ký với Sở, VN chưa chạy"]},
-{g:"b5",q:"Chu kỳ thanh toán?",a:["TPDN riêng lẻ: <b>T+0</b>", "Trái phiếu chính phủ: <b>T+1</b>", "Cổ phiếu: <b>T+2</b>", "Phải đủ tiền, đủ CK trước khi đặt lệnh; lỗi thì sửa qua tự doanh CTCK, vay SBL hoặc Quỹ hỗ trợ thanh toán"]}
+{g:"b5",q:"Chu kỳ thanh toán?",a:["TPDN riêng lẻ: <b>T+0</b>", "Trái phiếu chính phủ: <b>T+1</b>", "Cổ phiếu: <b>T+2</b>", "Phải đủ tiền, đủ CK trước khi đặt lệnh; lỗi thì sửa qua tự doanh CTCK, vay SBL hoặc Quỹ hỗ trợ thanh toán"]},
+{g:"b6",q:"CBTT bất thường: nhận ra bằng cách nào, hạn bao lâu?",a:["Chỉ <b>1 thời hạn: 24 giờ</b>", "Việc <b>có thể xảy ra hoặc không</b>, xảy ra thì đổi nhận định về giá trị DN, giá cổ phiếu", "Cô dặn: đừng học thuộc danh sách, hiểu tính chất"]},
+{g:"b6",q:"Giải thể và phá sản; chia và tách khác nhau gì?",a:["<b>Giải thể</b>: thủ tục hành chính, đã trả hết nợ", "<b>Phá sản</b>: thủ tục tại <b>toà án</b>, không trả được nợ; thụ lý đơn chưa phải là phá sản", "<b>Chia</b>: DN cũ chấm dứt. <b>Tách</b>: DN cũ còn"]},
+{g:"b6",q:"Cổ đông lớn và người nội bộ: ai công bố lúc nào?",a:["Cổ đông lớn: <b>chỉ SAU</b> giao dịch, 5 ngày làm việc", "Người nội bộ + người có liên quan: <b>TRƯỚC và SAU</b>", "Vừa lớn vừa nội bộ: theo <b>người nội bộ</b>"]},
+{g:"b6",q:"Đang giữ 5%, mua lên 5,1% rồi 5,35% rồi 6%: lúc nào phải công bố?",a:["5,1% và 5,35%: <b>không</b>", "Chạm <b>6%</b>: phải công bố, trong <b>5 ngày làm việc</b>", "Nhóm liên quan cộng dồn: chồng 1 + vợ 2 + con 3 = <b>6%</b> là cổ đông lớn"]},
+{g:"b6",q:"Người nội bộ: 3 tình huống hay bị bẫy?",a:["Nhận <b>tặng cho, thừa kế</b> ngoài sàn: vẫn phải CBTT", "<b>Công đoàn, đoàn thanh niên</b> trong DN mua: CBTT như người nội bộ", "Đăng ký mà <b>không giao dịch đủ</b>: công bố thêm nguyên nhân", "Ngưỡng 50 triệu mệnh giá = <b>5.000 cổ phiếu</b>"]},
+{g:"b6",q:"VSDC làm 3 việc gì?",a:["<b>Đăng ký</b>: quản lý danh sách cổ đông, phân bổ quyền", "<b>Lưu ký</b>: quản lý tài khoản (2 cấp)", "<b>Bù trừ, thanh toán</b> chứng khoán", "Không thanh toán tiền: cổ phiếu <b>BIDV</b>, phái sinh <b>VietinBank</b>, TPDN riêng lẻ <b>Vietcombank</b>"]},
+{g:"b6",q:"Công ty đại chúng: đăng ký và lưu ký tại VSDC, cái nào bắt buộc?",a:["<b>Đăng ký</b> tập trung: bắt buộc", "<b>Lưu ký</b>: chỉ khi đưa vào <b>giao dịch</b>", "Tài khoản 2 cấp: NĐT → thành viên lưu ký → VSDC"]},
+{g:"b6",q:"Ngày giao dịch không hưởng quyền là ngày nào?",a:["Ngày <b>liền trước</b> ngày đăng ký cuối cùng (vì T+2)", "Chốt ngày 14: mua ngày <b>12</b> được cổ tức, mua ngày <b>13</b> không", "Giá tham chiếu bị trừ phần quyền: 10% mệnh giá = 1.000 đ"]},
+{g:"b6",q:"Thành viên bù trừ trực tiếp và bù trừ chung?",a:["<b>Trực tiếp</b>: chỉ khách của mình, CTCK vốn <b>250 tỷ</b>", "<b>Chung</b>: thêm khách của CTCK khác, vốn <b>900 tỷ</b>", "Nợ/vốn chủ ≤ <b>5 lần</b>, vốn khả dụng ≥ <b>260%</b> liên tục <b>12 tháng</b>"]},
+{g:"b6",q:"CCP là gì, bao giờ chạy cho cổ phiếu?",a:["<b>Central Counterparty</b>: đối tác bù trừ trung tâm", "Tách giao dịch A-B thành <b>A-CCP</b> và <b>CCP-B</b>", "Phái sinh có từ <b>2017</b>; cổ phiếu dự kiến <b>quý 2/2027</b>; trái phiếu không theo CCP"]},
+{g:"b6",q:"Vì sao thanh toán cổ phiếu là T+2?",a:["Cần thời gian kiểm tra, <b>sửa lỗi</b>, vay bù phần thiếu", "Giữ nguyên tắc <b>DvP</b>: giao CK đồng thời trả tiền", "Thiếu tiền: <b>quỹ hỗ trợ thanh toán</b>. Thiếu CK: <b>SBL</b>", "Lệnh lỗi: vào <b>tự doanh</b> của CTCK"]},
+{g:"b6",q:"Thông tư nào về đăng ký, lưu ký, bù trừ đang áp dụng?",a:["<b>TT 145/2026</b>, ký 30/09/2026, hiệu lực <b>16/11/2026</b>", "Thay <b>TT 119/2020</b>", "Cô lưu ý: bộ đề có thể chưa kịp cập nhật"]}
 ];
 // Mẹo nhớ, theo đúng thứ tự thẻ ở trên
 const MEO=[
@@ -216,6 +228,18 @@ const MEO=[
 "Trăm sáu, năm sáu.",
 "100 chung, 30 ngân hàng, tổ chức không cần tiền trước.",
 "Margin chạy, khống và T+0 chưa.",
-"Riêng lẻ 0, Chính phủ 1, cổ phiếu 2."
+"Riêng lẻ 0, Chính phủ 1, cổ phiếu 2.",
+"Bất ngờ = 24 giờ.",
+"Chia là mất, tách còn; giải thể sạch nợ, phá sản ra toà.",
+"Lớn báo một lần, nội bộ báo hai lần.",
+"Bước qua bậc thang chẵn mới phải hô.",
+"Thừa kế, công đoàn, đổi tên chức: đều không thoát.",
+"Đăng ký = danh sách; lưu ký = tài khoản; tiền ở ngân hàng.",
+"Ghi tên thì phải, gửi kho thì tuỳ, muốn bán mới gửi.",
+"Chốt 14, mua 12 ăn, mua 13 nhịn.",
+"Trực tiếp nhà mình, chung cả hàng xóm: 250 – 900.",
+"Người đứng giữa giữ lời cho cả hai bên.",
+"Tiền trao cháo múc, hai ngày dọn lỗi.",
+"119 nghỉ, 145 lên."
 ];
 THE.forEach((t,k)=>{if(MEO[k])t.m=MEO[k]});
