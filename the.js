@@ -118,7 +118,19 @@ const THE=[
 {g:"b6",q:"Thành viên bù trừ trực tiếp và bù trừ chung?",a:["<b>Trực tiếp</b>: chỉ khách của mình, CTCK vốn <b>250 tỷ</b>", "<b>Chung</b>: thêm khách của CTCK khác, vốn <b>900 tỷ</b>", "Nợ/vốn chủ ≤ <b>5 lần</b>, vốn khả dụng ≥ <b>260%</b> liên tục <b>12 tháng</b>"]},
 {g:"b6",q:"CCP là gì, bao giờ chạy cho cổ phiếu?",a:["<b>Central Counterparty</b>: đối tác bù trừ trung tâm", "Tách giao dịch A-B thành <b>A-CCP</b> và <b>CCP-B</b>", "Phái sinh có từ <b>2017</b>; cổ phiếu dự kiến <b>quý 2/2027</b>; trái phiếu không theo CCP"]},
 {g:"b6",q:"Vì sao thanh toán cổ phiếu là T+2?",a:["Cần thời gian kiểm tra, <b>sửa lỗi</b>, vay bù phần thiếu", "Giữ nguyên tắc <b>DvP</b>: giao CK đồng thời trả tiền", "Thiếu tiền: <b>quỹ hỗ trợ thanh toán</b>. Thiếu CK: <b>SBL</b>", "Lệnh lỗi: vào <b>tự doanh</b> của CTCK"]},
-{g:"b6",q:"Thông tư nào về đăng ký, lưu ký, bù trừ đang áp dụng?",a:["<b>TT 145/2026</b>, ký 30/09/2026, hiệu lực <b>16/11/2026</b>", "Thay <b>TT 119/2020</b>", "Cô lưu ý: bộ đề có thể chưa kịp cập nhật"]}
+{g:"b6",q:"Thông tư nào về đăng ký, lưu ký, bù trừ đang áp dụng?",a:["<b>TT 145/2026</b>, ký 30/09/2026, hiệu lực <b>16/11/2026</b>", "Thay <b>TT 119/2020</b>", "Cô lưu ý: bộ đề có thể chưa kịp cập nhật"]},
+{g:"b7",q:"CTQLQ được làm những nghiệp vụ nào, hình thức gì?",a:["<b>3 nghiệp vụ</b>: quản lý quỹ, quản lý danh mục đầu tư, tư vấn đầu tư CK", "Hình thức: <b>công ty cổ phần</b> hoặc <b>TNHH</b>", "Lập theo Luật DN thì <b>không bao giờ</b> đăng ký được ngành quản lý quỹ"]},
+{g:"b7",q:"Điều kiện cấp phép CTQLQ: vốn, người?",a:["Vốn điều lệ tối thiểu <b>25 tỷ</b> ⚠", "Tối thiểu <b>5</b> nhân viên có CCHN quản lý quỹ + <b>1</b> nhân viên tuân thủ", "TGĐ/PTGĐ: <b>4 năm</b> kinh nghiệm, không bị phạt CK trong <b>6 tháng</b>"]},
+{g:"b7",q:"Cổ đông sáng lập và cơ cấu sở hữu CTQLQ?",a:["Pháp nhân: <b>lãi 2 năm liền trước</b>, BCTC kiểm toán <b>chấp nhận toàn phần</b>", "Tổ chức giữ <b>≥ 65%</b> vốn, trong đó NHTM + bảo hiểm + CTCK <b>≥ 30%</b>", "TNHH 1 thành viên: chủ sở hữu NHTM/BH/CTCK nắm <b>100%</b>"]},
+{g:"b7",q:"Kiểm soát nội bộ và kiểm toán nội bộ của CTQLQ?",a:["Kiểm soát nội bộ: <b>mọi CTQLQ</b>; 1 tuân thủ (bằng luật) + 1 kế toán", "Kiểm toán nội bộ: bắt buộc khi CTQLQ là <b>công ty đại chúng</b> hoặc <b>quản lý quỹ đại chúng</b>", "Kiểm toán nội bộ: <b>3 năm</b> kinh nghiệm, <b>không kiêm nhiệm</b>"]},
+{g:"b7",q:"An toàn tài chính CTQLQ: 3 mức?",a:["Cảnh báo <b>&lt; 180%</b>: báo cáo 2 lần/tháng", "Kiểm soát <b>&lt; 150%</b>: 1 lần/tuần, tối đa <b>12 tháng</b>", "Kiểm soát đặc biệt <b>&lt; 120%</b>: hằng ngày, tối đa <b>4 tháng</b>", "Ra: <b>≥ 180% trong 3 tháng liền</b>, kỳ cuối được kiểm toán"]},
+{g:"b7",q:"Quỹ thành viên: điều kiện?",a:["<b>2–99</b> thành viên, <b>toàn bộ NĐT chuyên nghiệp</b>", "Vốn <b>≥ 50 tỷ</b>", "CTQLQ có ≥ 2 người điều hành có CCHN, không đang bị cảnh báo/kiểm soát", "Tài sản lưu ký ở 1 ngân hàng lưu ký độc lập"]},
+{g:"b7",q:"Quỹ đại chúng: lập quỹ cần gì, phân phối bao lâu?",a:["Đăng ký chào bán <b>≥ 50 tỷ</b>, có <b>ngân hàng giám sát</b>", "Đăng ký mua <b>≥ 20 ngày</b>; phân phối <b>≤ 90 ngày</b> (gia hạn ≤ 30)", "Lập quỹ: <b>≥ 100 NĐT</b> (không kể chuyên nghiệp, trừ ETF) và <b>≥ 50 tỷ</b>; hồ sơ trong 10 ngày", "Niêm yết trong <b>30 ngày</b> (trừ quỹ mở)"]},
+{g:"b7",q:"Quỹ mở khác quỹ đóng ở đâu?",a:["Mở: NĐT <b>bán lại cho quỹ</b>, giá <b>NAV/CCQ</b>, vốn thay đổi liên tục, <b>không niêm yết</b>", "Đóng: NĐT mua bán <b>với nhau trên sàn</b>, giá <b>thị trường</b> (có thể lệch NAV), vốn không đổi", "Quỹ mở <b>không</b> đầu tư BĐS; quỹ đóng ≤ 10% NAV"]},
+{g:"b7",q:"Quỹ ETF: góp vốn bằng gì, chỉ số ai làm?",a:["<b>Thành viên lập quỹ (AP)</b> góp <b>danh mục CK cơ cấu</b>, đổi lấy CCQ", "Danh mục ≥ <b>50%</b> số CK của chỉ số, giá trị ≥ <b>95%</b>", "Chỉ số do <b>Sở GDCK</b> xây dựng: VN30, VN100, VNDIAMOND...", "Phí: AP ≤ 0,5%, NĐT ≤ 1% (quỹ mở: phát hành ≤ 5%, mua lại ≤ 3%)"]},
+{g:"b7",q:"Quỹ nào được đầu tư cái gì?",a:["Góp vốn lập công ty: <b>chỉ quỹ thành viên</b>", "BĐS, cổ phiếu chưa niêm yết, TP riêng lẻ: thành viên, đóng, BĐS", "Phái sinh (chỉ phòng ngừa): quỹ mở, ETF", "Quỹ trái phiếu ≥ <b>80%</b>; quỹ BĐS <b>65/35</b>"]},
+{g:"b7",q:"Hạn mức đầu tư quỹ đại chúng?",a:["≤ <b>10%</b> CK đang lưu hành của 1 tổ chức (trừ TPCP)", "≤ <b>20%</b> NAV vào 1 tổ chức phát hành", "≤ <b>30%</b> NAV vào nhóm công ty liên quan sở hữu", "Vào quỹ khác: 10% CCQ quỹ đó, 20% NAV/1 quỹ, 30% NAV tất cả"]},
+{g:"b7",q:"Văn bản và báo cáo của CTQLQ, quỹ?",a:["<b>TT 98/2020</b> quỹ; <b>TT 99/2020</b> CTQLQ; TT 91 an toàn tài chính; TT 96 CBTT", "Tuần: thay đổi NAV. Tháng, quý, 6 tháng, năm: hoạt động, BCTC, ATTC", "CBTT: đầy đủ, chính xác, kịp thời; website CTQLQ + hệ thống UBCK + Sở (quỹ niêm yết)"]}
 ];
 // Mẹo nhớ, theo đúng thứ tự thẻ ở trên
 const MEO=[
@@ -240,6 +252,18 @@ const MEO=[
 "Trực tiếp nhà mình, chung cả hàng xóm: 250 – 900.",
 "Người đứng giữa giữ lời cho cả hai bên.",
 "Tiền trao cháo múc, hai ngày dọn lỗi.",
-"119 nghỉ, 145 lên."
+"119 nghỉ, 145 lên.",
+"Quỹ – Danh mục – Tư vấn.",
+"25 tỷ, 5 chứng chỉ, 4 năm.",
+"Sáu lăm tổ chức, ba mươi tài chính.",
+"Đại chúng mới cần kiểm toán trong nhà.",
+"180 – 150 – 120; mười hai tháng, bốn tháng.",
+"Hai tới chín chín, toàn dân chuyên.",
+"Trăm người, năm mươi tỷ, chín mươi ngày.",
+"Mở trả lại quỹ, đóng bán cho nhau.",
+"Góp rổ, đổi chứng chỉ, lên sàn.",
+"Thành viên tự do nhất, quỹ mở hiền nhất.",
+"10 – 20 – 30.",
+"98 quỹ, 99 công ty."
 ];
 THE.forEach((t,k)=>{if(MEO[k])t.m=MEO[k]});
