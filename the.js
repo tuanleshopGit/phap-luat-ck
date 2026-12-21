@@ -130,7 +130,19 @@ const THE=[
 {g:"b7",q:"Quỹ ETF: góp vốn bằng gì, chỉ số ai làm?",a:["<b>Thành viên lập quỹ (AP)</b> góp <b>danh mục CK cơ cấu</b>, đổi lấy CCQ", "Danh mục ≥ <b>50%</b> số CK của chỉ số, giá trị ≥ <b>95%</b>", "Chỉ số do <b>Sở GDCK</b> xây dựng: VN30, VN100, VNDIAMOND...", "Phí: AP ≤ 0,5%, NĐT ≤ 1% (quỹ mở: phát hành ≤ 5%, mua lại ≤ 3%)"]},
 {g:"b7",q:"Quỹ nào được đầu tư cái gì?",a:["Góp vốn lập công ty: <b>chỉ quỹ thành viên</b>", "BĐS, cổ phiếu chưa niêm yết, TP riêng lẻ: thành viên, đóng, BĐS", "Phái sinh (chỉ phòng ngừa): quỹ mở, ETF", "Quỹ trái phiếu ≥ <b>80%</b>; quỹ BĐS <b>65/35</b>"]},
 {g:"b7",q:"Hạn mức đầu tư quỹ đại chúng?",a:["≤ <b>10%</b> CK đang lưu hành của 1 tổ chức (trừ TPCP)", "≤ <b>20%</b> NAV vào 1 tổ chức phát hành", "≤ <b>30%</b> NAV vào nhóm công ty liên quan sở hữu", "Vào quỹ khác: 10% CCQ quỹ đó, 20% NAV/1 quỹ, 30% NAV tất cả"]},
-{g:"b7",q:"Văn bản và báo cáo của CTQLQ, quỹ?",a:["<b>TT 98/2020</b> quỹ; <b>TT 99/2020</b> CTQLQ; TT 91 an toàn tài chính; TT 96 CBTT", "Tuần: thay đổi NAV. Tháng, quý, 6 tháng, năm: hoạt động, BCTC, ATTC", "CBTT: đầy đủ, chính xác, kịp thời; website CTQLQ + hệ thống UBCK + Sở (quỹ niêm yết)"]}
+{g:"b7",q:"Văn bản và báo cáo của CTQLQ, quỹ?",a:["<b>TT 98/2020</b> quỹ; <b>TT 99/2020</b> CTQLQ; TT 91 an toàn tài chính; TT 96 CBTT", "Tuần: thay đổi NAV. Tháng, quý, 6 tháng, năm: hoạt động, BCTC, ATTC", "CBTT: đầy đủ, chính xác, kịp thời; website CTQLQ + hệ thống UBCK + Sở (quỹ niêm yết)"]},
+{g:"b8",q:"Phạm vi quản lý nhà nước về chứng khoán? (cô mách đề)",a:["<b>Mọi hoạt động</b> về CK và TTCK", "Với <b>mọi tổ chức, cá nhân</b> tham gia, kể cả kiểm toán, Sở GDCK, VSDC", "Đi song song với tự quản của Sở, không thay thế"]},
+{g:"b8",q:"Ai ban hành luật, nghị định, thông tư về CK?",a:["Quốc hội: luật; Chính phủ: nghị định; <b>Bộ Tài chính: thông tư</b>", "<b>UBCKNN không</b> ban hành văn bản quy phạm, chỉ dự thảo trình"]},
+{g:"b8",q:"Giám sát TTCK có mấy cấp?",a:["<b>3 cấp</b>: (1) CTCK; (2) Sở GDCK + VSDC; (3) UBCKNN", "VNX ban hành tiêu chí; HNX, HSX trực tiếp giám sát khu vực mình"]},
+{g:"b8",q:"Giám sát khác thanh tra thế nào?",a:["Giám sát: liên tục, để <b>phát hiện sớm, ngăn chặn</b>", "Thanh tra: xác định vi phạm, <b>xử phạt hành chính</b>", "Có dấu hiệu hình sự thì chuyển hồ sơ cho cơ quan tố tụng"]},
+{g:"b8",q:"Các hình thức xử phạt hành chính về CK? (cô mách đề)",a:["<b>Chính (chọn 1)</b>: cảnh cáo, phạt tiền, đình chỉ giao dịch 1–12 tháng, tước giấy chứng nhận VPĐD/CCHN", "<b>Bổ sung (1 hoặc nhiều)</b>: đình chỉ hoạt động, tước phép, tịch thu", "<b>Khắc phục hậu quả</b> là nhóm riêng: hoàn tiền, nộp lợi bất hợp pháp, cải chính"]},
+{g:"b8",q:"Nguyên tắc xử phạt hành chính cần nhớ?",a:["1 hành vi phạt <b>1 lần</b>; nhiều người cùng làm thì ai cũng bị phạt", "<b>Người xử phạt phải chứng minh</b>", "Tổ chức phạt tiền <b>gấp 2</b> cá nhân; thời hiệu <b>2 năm</b>"]},
+{g:"b8",q:"Mức phạt tiền hành chính tối đa về CK?",a:["<b>3 tỷ</b> tổ chức / <b>1,5 tỷ</b> cá nhân", "Thao túng, nội gián: <b>10 lần / 5 lần</b> khoản thu trái pháp luật", "Người phạt: Chủ tịch UBCKNN, Chủ tịch UBND tỉnh"]},
+{g:"b8",q:"Chánh Thanh tra UBCKNN phạt tiền tối đa bao nhiêu? ⚠",a:["Slide 21/12 (NĐ 156): <b>100 / 50 triệu</b>", "Slide tháng 10 (NĐ 306, hiệu lực 9/1/2026): <b>2,4 / 1,2 tỷ</b>", "Hai slide lệch nhau, xem đề hỏi theo nghị định nào"]},
+{g:"b8",q:"4 tội chứng khoán trong Bộ luật Hình sự?",a:["<b>209</b> công bố sai lệch, che giấu thông tin (tù tối đa <b>5 năm</b>)", "<b>210</b> sử dụng thông tin nội bộ (7 năm)", "<b>211</b> thao túng thị trường (7 năm)", "<b>212</b> làm giả tài liệu hồ sơ chào bán, niêm yết (7 năm)"]},
+{g:"b8",q:"Pháp nhân bị xử hình sự về CK thế nào?",a:["3 tội: 209, 210, 211 (<b>không có 212</b>)", "Phạt tiền tối đa <b>5 tỷ</b> (209), <b>10 tỷ</b> (210, 211); không phạt tù", "Bổ sung: cấm kinh doanh, cấm huy động vốn 1–3 năm"]},
+{g:"b8",q:"Phạt tiền hành chính khác phạt tiền hình sự ở đâu?",a:["Hành chính: cơ quan hành chính phạt, <b>không án tích</b>", "Hình sự: <b>toà án</b> tuyên, <b>có án tích</b>, căn cứ duy nhất là Bộ luật Hình sự"]},
+{g:"b8",q:"Khiếu nại khác tố cáo thế nào?",a:["Khiếu nại: <b>quyết định, hành vi hành chính</b> đụng tới quyền lợi <b>của mình</b>; 90 ngày", "Tố cáo: <b>mọi vi phạm pháp luật</b> của bất cứ ai, phạm vi rộng hơn"]}
 ];
 // Mẹo nhớ, theo đúng thứ tự thẻ ở trên
 const MEO=[
@@ -264,6 +276,18 @@ const MEO=[
 "Góp rổ, đổi chứng chỉ, lên sàn.",
 "Thành viên tự do nhất, quỹ mở hiền nhất.",
 "10 – 20 – 30.",
-"98 quỹ, 99 công ty."
+"98 quỹ, 99 công ty.",
+"Mọi người, mọi việc.",
+"Uỷ ban soạn, Bộ ký.",
+"Công ty – Sở – Uỷ ban.",
+"Giám sát canh cửa, thanh tra lập biên bản.",
+"Một chính, nhiều phụ, rồi dọn hậu quả.",
+"Một lần, gấp đôi, hai năm.",
+"3 – 1,5 tỷ; 10 – 5 lần.",
+"Cũ tính trăm triệu, mới tính tỷ.",
+"Sai tin – nội gián – thao túng – giả hồ sơ; 5 – 7 – 7 – 7.",
+"Pháp nhân không ngồi tù, không dính 212.",
+"Cùng là tiền, khác ở án tích.",
+"Khiếu nại việc mình, tố cáo việc người."
 ];
 THE.forEach((t,k)=>{if(MEO[k])t.m=MEO[k]});
