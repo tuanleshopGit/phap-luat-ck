@@ -1,8 +1,8 @@
 (window.BAI=window.BAI||[]).push({
  "ma": "bai-11",
  "ten": "Bài 11: Thị trường giao dịch chứng khoán, niêm yết, UPCoM",
- "dai": 559.09,
- "ket": 529.18,
+ "dai": 559.73,
+ "ket": 529.82,
  "cau": [
   {
    "q": "Thị trường giao dịch chứng khoán chia thành mấy loại? Sở giao dịch thuộc loại nào?",
@@ -57,9 +57,9 @@
    "a": [
     "Công ty cổ phần có vốn điều lệ đã góp từ 30 tỷ đồng trở lên",
     "Căn cứ báo cáo tài chính gần nhất đã kiểm toán",
-    "Có giá trị vốn hoá tối thiểu theo quy định"
+    "Giá trị vốn hoá cũng tối thiểu 30 tỷ đồng"
    ],
-   "m": "Niêm yết cũng bắt đầu từ ba mươi tỷ.",
+   "m": "Vốn điều lệ ba mươi tỷ, vốn hoá cũng ba mươi tỷ.",
    "b": 133.89,
    "ch": 138.95,
    "d": 143.95
@@ -72,9 +72,9 @@
     "Trừ khi đã chào bán cổ phiếu ra công chúng hoặc là doanh nghiệp cổ phần hoá"
    ],
    "m": "Hai năm ở UPCoM, trừ khi đi đường IPO.",
-   "b": 160.7,
-   "ch": 164.47,
-   "d": 169.47
+   "b": 161.34,
+   "ch": 165.11,
+   "d": 170.11
   },
   {
    "q": "Điều kiện kinh doanh để niêm yết cổ phiếu?",
@@ -85,9 +85,9 @@
     "Không có lỗ luỹ kế theo báo cáo gần nhất"
    ],
    "m": "ROE năm phần trăm, lãi hai năm, nợ không quá một năm.",
-   "b": 187.1,
-   "ch": 190.65,
-   "d": 195.65
+   "b": 187.74,
+   "ch": 191.29,
+   "d": 196.29
   },
   {
    "q": "Điều kiện cổ đông khi niêm yết, và cam kết giữ cổ phiếu của người nội bộ?",
@@ -97,9 +97,9 @@
     "Và giữ 50% số cổ phiếu đó trong 6 tháng tiếp theo"
    ],
    "m": "Giữ hết nửa năm, giữ nửa nửa năm sau.",
-   "b": 214.09,
-   "ch": 219.46,
-   "d": 224.46
+   "b": 214.73,
+   "ch": 220.1,
+   "d": 225.1
   },
   {
    "q": "Những chứng khoán nào bắt buộc phải niêm yết?",
@@ -110,9 +110,9 @@
     "Quy định tại Điều 48 Luật Chứng khoán"
    ],
    "m": "Quỹ đóng, ETF, chứng quyền thì phải lên sàn.",
-   "b": 250.17,
-   "ch": 253.98,
-   "d": 258.98
+   "b": 250.81,
+   "ch": 254.62,
+   "d": 259.62
   },
   {
    "q": "Điều kiện hủy niêm yết bắt buộc đối với cổ phiếu?",
@@ -123,9 +123,9 @@
     "Chậm nộp báo cáo tài chính năm 3 năm liên tiếp, hoặc vi phạm pháp luật nghiêm trọng"
    ],
    "m": "Lỗ ba năm, kiểm toán chê, trễ báo cáo ba năm.",
-   "b": 274.91,
-   "ch": 278.89,
-   "d": 283.89
+   "b": 275.55,
+   "ch": 279.53,
+   "d": 284.53
   },
   {
    "q": "Hủy niêm yết tự nguyện cổ phiếu do ai quyết định? Chứng quyền có bảo đảm hủy một phần thì sao?",
@@ -134,9 +134,9 @@
     "Chứng quyền có bảo đảm: số chứng quyền còn lại sau khi hủy phải đạt tối thiểu 10% số đã phát hành"
    ],
    "m": "Cổ đông quyết, chứng quyền giữ lại một phần mười.",
-   "b": 309.79,
-   "ch": 316.18,
-   "d": 321.18
+   "b": 310.43,
+   "ch": 316.82,
+   "d": 321.82
   },
   {
    "q": "Công ty đại chúng phải hoàn tất đăng ký chứng khoán tại VSDC và đăng ký giao dịch UPCoM trong bao lâu?",
@@ -146,9 +146,9 @@
     "Cổ phiếu bị hủy niêm yết: Sở phối hợp VSDC đăng ký giao dịch trong 7 ngày làm việc"
    ],
    "m": "Ba mươi ngày vào kho, vào chợ.",
-   "b": 340.32,
-   "ch": 349.4,
-   "d": 354.4
+   "b": 340.96,
+   "ch": 350.04,
+   "d": 355.04
   },
   {
    "q": "Thời gian giao dịch của thị trường cổ phiếu và thị trường phái sinh?",
@@ -158,9 +158,9 @@
     "Tổng giám đốc Sở có thể đổi giờ sau khi UBCKNN chấp thuận"
    ],
    "m": "Phái sinh dậy sớm mười lăm phút.",
-   "b": 380.31,
-   "ch": 385.32,
-   "d": 390.32
+   "b": 380.95,
+   "ch": 385.96,
+   "d": 390.96
   },
   {
    "q": "Nguyên tắc khớp lệnh mua và bán trên hệ thống giao dịch?",
@@ -169,9 +169,9 @@
     "Cùng giá thì ưu tiên về THỜI GIAN: lệnh vào hệ thống trước được khớp trước"
    ],
    "m": "Giá trước, giờ sau.",
-   "b": 410.73,
-   "ch": 415.14,
-   "d": 420.14
+   "b": 411.37,
+   "ch": 415.78,
+   "d": 420.78
   },
   {
    "q": "Nhà đầu tư cá nhân được mở bao nhiêu tài khoản giao dịch chứng khoán?",
@@ -180,9 +180,9 @@
     "Nhưng tại mỗi công ty chứng khoán chỉ được mở 1 tài khoản"
    ],
    "m": "Nhiều công ty, mỗi nơi một tài khoản.",
-   "b": 435.85,
-   "ch": 440.83,
-   "d": 445.83
+   "b": 436.49,
+   "ch": 441.47,
+   "d": 446.47
   },
   {
    "q": "Thị trường phái sinh có mấy loại thành viên? Thành viên giao dịch phải có gì?",
@@ -192,9 +192,9 @@
     "Phải có giấy chứng nhận đủ điều kiện môi giới chứng khoán phái sinh do UBCKNN cấp, và đáp ứng hạ tầng công nghệ theo yêu cầu của Sở"
    ],
    "m": "Thường và đặc biệt; môi giới phái sinh phải có giấy riêng.",
-   "b": 458.64,
-   "ch": 464.28,
-   "d": 469.28
+   "b": 459.28,
+   "ch": 464.92,
+   "d": 469.92
   },
   {
    "q": "Theo lộ trình giáo trình ghi, hai Sở con phân vai thế nào về sau? ⚠",
@@ -204,9 +204,9 @@
     "Mốc đã qua, thực tế cần đối chiếu văn bản hiện hành"
    ],
    "m": "Cổ phiếu về Sài Gòn, trái phiếu và phái sinh ở Hà Nội.",
-   "b": 493.36,
-   "ch": 498.53,
-   "d": 503.53
+   "b": 494.0,
+   "ch": 499.17,
+   "d": 504.17
   }
  ]
 });

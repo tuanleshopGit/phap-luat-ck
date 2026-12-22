@@ -1,8 +1,8 @@
 (window.BAI=window.BAI||[]).push({
  "ma": "bai-13",
  "ten": "Bài 13: Công ty quản lý quỹ (giáo trình)",
- "dai": 404.29,
- "ket": 377.24,
+ "dai": 412.66,
+ "ket": 385.61,
  "cau": [
   {
    "q": "Vốn điều lệ thực góp tối thiểu khi thành lập công ty quản lý quỹ?",
@@ -28,12 +28,11 @@
    "d": 45.01
   },
   {
-   "q": "Điều kiện của người điều hành chủ chốt công ty quản lý quỹ? ⚠",
+   "q": "Điều kiện của người điều hành chủ chốt công ty quản lý quỹ?",
    "a": [
     "Không bị xử phạt hành chính về chứng khoán trong 6 tháng gần nhất",
     "Ít nhất 4 năm kinh nghiệm tại bộ phận nghiệp vụ tài chính, ngân hàng, bảo hiểm hoặc tài chính, kế toán, đầu tư của doanh nghiệp",
-    "Có chứng chỉ hành nghề quản lý quỹ hoặc chứng chỉ tương đương của nước thuộc OECD",
-    "Chữ nhận tự động mờ, cần đối chiếu văn bản"
+    "Có chứng chỉ hành nghề quản lý quỹ hoặc chứng chỉ tương đương của nước thuộc OECD"
    ],
    "m": "Sáu tháng sạch, bốn năm nghề, có chứng chỉ.",
    "b": 62.84,
@@ -47,10 +46,10 @@
     "Tỷ lệ sở hữu của các cổ đông sáng lập là tổ chức tối thiểu 65% vốn điều lệ",
     "Cổ đông từ 10% trở lên cùng người liên quan không sở hữu trên 5% vốn điều lệ của một công ty quản lý quỹ khác"
    ],
-   "m": "Sáu mươi lăm tổ chức, mười phần trăm báo, năm phần trăm công ty khác.",
-   "b": 99.94,
-   "ch": 104.39,
-   "d": 109.39
+   "m": "Tổ chức giữ sáu mươi lăm. Ai có từ mười phần trăm thì ở công ty khác không quá năm.",
+   "b": 96.7,
+   "ch": 101.15,
+   "d": 106.15
   },
   {
    "q": "Ba nghiệp vụ chính công ty quản lý quỹ có thể làm?",
@@ -61,9 +60,9 @@
     "Phải tách biệt tổ chức, nhân sự, hoạt động giữa các nghiệp vụ"
    ],
    "m": "Quỹ, danh mục, tư vấn.",
-   "b": 139.87,
-   "ch": 144.28,
-   "d": 149.28
+   "b": 138.65,
+   "ch": 143.06,
+   "d": 148.06
   },
   {
    "q": "Quản lý danh mục đầu tư: hợp đồng ủy thác và những điều cấm?",
@@ -73,9 +72,9 @@
     "Không đầu tư vào tổ chức mà thành viên quản trị, điều hành, nhân viên của công ty có lợi ích liên quan (theo quy định)"
    ],
    "m": "Tiền uỷ thác không cho vay, không bảo lãnh.",
-   "b": 165.15,
-   "ch": 169.92,
-   "d": 174.92
+   "b": 163.93,
+   "ch": 168.7,
+   "d": 173.7
   },
   {
    "q": "Tỷ lệ an toàn tài chính của công ty quản lý quỹ?",
@@ -85,9 +84,9 @@
     "Quản lý quỹ phải báo cáo tỷ lệ này hằng tháng; ngày 30 tháng 6 được soát xét, ngày 31 tháng 12 được kiểm toán"
    ],
    "m": "Giống công ty chứng khoán: một trăm tám mươi.",
-   "b": 198.12,
-   "ch": 202.23,
-   "d": 207.23
+   "b": 196.9,
+   "ch": 201.01,
+   "d": 206.01
   },
   {
    "q": "Công ty quản lý quỹ ký hợp đồng gì với ngân hàng để giữ tài sản?",
@@ -96,9 +95,9 @@
     "Với quỹ thành viên, công ty đầu tư chứng khoán riêng lẻ, danh mục ủy thác"
    ],
    "m": "Tiền quỹ nằm ở ngân hàng, không nằm ở công ty.",
-   "b": 231.17,
-   "ch": 236.22,
-   "d": 241.22
+   "b": 229.95,
+   "ch": 235.0,
+   "d": 240.0
   },
   {
    "q": "Về vốn kinh doanh và cho vay, công ty quản lý quỹ phải tuân thủ gì?",
@@ -108,19 +107,20 @@
     "Không góp vốn lập, mua cổ phần công ty quản lý quỹ hay công ty chứng khoán khác (trừ hợp nhất, sáp nhập...)"
    ],
    "m": "Vốn nhà, không cho vay, không chéo sở hữu.",
-   "b": 257.29,
-   "ch": 262.85,
-   "d": 267.85
+   "b": 256.07,
+   "ch": 261.63,
+   "d": 266.63
   },
   {
    "q": "Giao dịch với cổ đông lớn của công ty quản lý quỹ có ngưỡng nào?",
    "a": [
-    "Hợp đồng, giao dịch của công ty với cổ đông, thành viên góp vốn từ 35% vốn điều lệ trở lên, thành viên quản trị, điều hành và người liên quan phải tuân thủ quy định riêng về chấp thuận"
+    "Hợp đồng, giao dịch của công ty với cổ đông, thành viên góp vốn từ 35% vốn điều lệ trở lên, thành viên quản trị, điều hành và người liên quan phải được chấp thuận trước",
+    "Cần số cổ đông đại diện từ 65% tổng số phiếu biểu quyết còn lại đồng ý, hoặc chủ sở hữu đồng ý bằng văn bản"
    ],
-   "m": "Ba mươi lăm phần trăm vốn điều lệ là ngưỡng chủ lớn.",
-   "b": 293.78,
-   "ch": 298.74,
-   "d": 303.74
+   "m": "Chủ lớn từ ba mươi lăm phần trăm, cần sáu mươi lăm phần trăm phiếu còn lại đồng ý.",
+   "b": 292.56,
+   "ch": 297.52,
+   "d": 302.52
   },
   {
    "q": "Báo cáo định kỳ của công ty quản lý quỹ?",
@@ -130,9 +130,9 @@
     "Báo cáo tài chính quý; bán niên soát xét; năm có kiểm toán của tổ chức được chấp thuận"
    ],
    "m": "Tháng, quý, bán niên, năm.",
-   "b": 323.44,
-   "ch": 327.2,
-   "d": 332.2
+   "b": 331.81,
+   "ch": 335.57,
+   "d": 340.57
   },
   {
    "q": "Khi nào Giấy phép của công ty quản lý quỹ bị thu hồi vì không hoạt động?",
@@ -141,9 +141,9 @@
     "Mục đích: buộc công ty quản lý quỹ hoạt động đúng lĩnh vực chính"
    ],
    "m": "Hai năm không quản lý quỹ thì mất phép.",
-   "b": 350.61,
-   "ch": 356.04,
-   "d": 361.04
+   "b": 358.98,
+   "ch": 364.41,
+   "d": 369.41
   }
  ]
 });

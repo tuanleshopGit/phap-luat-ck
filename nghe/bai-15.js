@@ -1,8 +1,8 @@
 (window.BAI=window.BAI||[]).push({
  "ma": "bai-15",
  "ten": "Bài 15: Đăng ký, lưu ký, bù trừ, thanh toán (giáo trình)",
- "dai": 476.35,
- "ket": 444.31,
+ "dai": 480.27,
+ "ket": 448.23,
  "cau": [
   {
    "q": "Tổng công ty Lưu ký và Bù trừ chứng khoán Việt Nam hình thành thế nào?",
@@ -20,7 +20,8 @@
    "a": [
     "Thành viên lưu ký",
     "Thành viên bù trừ, gồm thành viên bù trừ trực tiếp và thành viên bù trừ chung",
-    "Thành viên bù trừ chung có khách hàng là các thành viên bù trừ không trực tiếp"
+    "Bù trừ trực tiếp: làm cho chính mình và khách hàng của mình",
+    "Bù trừ chung: làm thêm cho thành viên giao dịch không bù trừ và khách hàng của họ"
    ],
    "m": "Lưu ký, và bù trừ trực tiếp hoặc chung.",
    "b": 50.03,
@@ -34,9 +35,9 @@
     "Phải đăng ký thành viên bù trừ trong 12 tháng kể từ ngày UBCKNN cấp Giấy chứng nhận đủ điều kiện"
    ],
    "m": "Mười hai tháng để đăng ký sau khi được cấp giấy.",
-   "b": 77.1,
-   "ch": 81.55,
-   "d": 86.55
+   "b": 81.02,
+   "ch": 85.47,
+   "d": 90.47
   },
   {
    "q": "Vốn tối thiểu của thành viên bù trừ trực tiếp và bù trừ chung (thị trường cơ sở)?",
@@ -46,9 +47,9 @@
     "Vốn điều lệ và vốn chủ sở hữu đều phải đạt mức đó"
    ],
    "m": "Trực tiếp một nghìn và hai trăm năm mươi, chung bảy nghìn và chín trăm.",
-   "b": 104.37,
-   "ch": 109.57,
-   "d": 114.57
+   "b": 108.29,
+   "ch": 113.49,
+   "d": 118.49
   },
   {
    "q": "Điều kiện tài chính của công ty chứng khoán làm thành viên bù trừ?",
@@ -58,9 +59,9 @@
     "Tỷ lệ vốn khả dụng tối thiểu 260% liên tục trong 12 tháng gần nhất"
    ],
    "m": "Năm lần nợ, hai trăm sáu mươi vốn khả dụng.",
-   "b": 134.97,
-   "ch": 140.0,
-   "d": 145.0
+   "b": 138.89,
+   "ch": 143.92,
+   "d": 148.92
   },
   {
    "q": "Thành viên bù trừ phái sinh của công ty chứng khoán: vốn và điều kiện?",
@@ -71,9 +72,9 @@
     "Tỷ lệ vốn khả dụng tối thiểu 260% liên tục 12 tháng; nợ trên vốn chủ không quá 5 lần"
    ],
    "m": "Chín trăm, một nghìn hai trăm, không lỗ hai năm.",
-   "b": 162.01,
-   "ch": 167.32,
-   "d": 172.32
+   "b": 165.93,
+   "ch": 171.24,
+   "d": 176.24
   },
   {
    "q": "Ngân hàng thanh toán phải đáp ứng gì?",
@@ -84,9 +85,9 @@
     "Lưu giữ số liệu thanh toán giao dịch ít nhất 10 năm"
    ],
    "m": "Mười nghìn tỷ, lãi hai năm, giữ số liệu mười năm.",
-   "b": 195.51,
-   "ch": 198.97,
-   "d": 203.97
+   "b": 199.43,
+   "ch": 202.89,
+   "d": 207.89
   },
   {
    "q": "Mô hình đối tác bù trừ trung tâm (CCP) có lợi gì?",
@@ -96,9 +97,9 @@
     "VSDC hằng ngày tính lãi lỗ vị thế và tài sản ký quỹ duy trì tối thiểu"
    ],
    "m": "Đứng giữa bảo đảm cho cả hai bên.",
-   "b": 224.45,
-   "ch": 229.22,
-   "d": 234.22
+   "b": 228.37,
+   "ch": 233.14,
+   "d": 238.14
   },
   {
    "q": "Chu kỳ thanh toán của trái phiếu và của cổ phiếu, chứng chỉ quỹ?",
@@ -108,9 +109,9 @@
     "Thanh toán theo kết quả bù trừ đa phương"
    ],
    "m": "Trái phiếu một ngày, cổ phiếu hai ngày.",
-   "b": 255.17,
-   "ch": 259.97,
-   "d": 264.97
+   "b": 259.09,
+   "ch": 263.89,
+   "d": 268.89
   },
   {
    "q": "Mỗi thành viên lưu ký mở mấy tài khoản tại VSDC? Nhà đầu tư mở mấy tài khoản lưu ký?",
@@ -120,9 +121,9 @@
     "Nhà đầu tư mở 1 tài khoản lưu ký tại mỗi thành viên lưu ký"
    ],
    "m": "Một thành viên một tài khoản, trừ chứng quyền.",
-   "b": 277.95,
-   "ch": 285.89,
-   "d": 290.89
+   "b": 281.87,
+   "ch": 289.81,
+   "d": 294.81
   },
   {
    "q": "Sao kê tài khoản lưu ký: thành viên lưu ký phải gửi sau bao lâu?",
@@ -130,9 +131,9 @@
     "Sau 1 ngày làm việc kể từ ngày khách hàng có yêu cầu"
    ],
    "m": "Yêu cầu hôm nay, sao kê một ngày làm việc.",
-   "b": 313.06,
-   "ch": 318.21,
-   "d": 323.21
+   "b": 316.98,
+   "ch": 322.13,
+   "d": 327.13
   },
   {
    "q": "Thành viên thiếu tiền hoặc thiếu chứng khoán thanh toán thì hỗ trợ bằng cách nào?",
@@ -143,9 +144,9 @@
     "Hoặc lùi thời hạn thanh toán"
    ],
    "m": "Vay quỹ, vay ngân hàng, hay lùi ngày.",
-   "b": 332.9,
-   "ch": 338.42,
-   "d": 343.42
+   "b": 336.82,
+   "ch": 342.34,
+   "d": 347.34
   },
   {
    "q": "Lùi thanh toán phần chứng khoán thiếu được tối đa bao lâu?",
@@ -154,9 +155,9 @@
     "Tách số lượng chứng khoán thiếu để lùi thanh toán"
    ],
    "m": "Lùi tối đa ba ngày làm việc.",
-   "b": 367.86,
-   "ch": 372.39,
-   "d": 377.39
+   "b": 371.78,
+   "ch": 376.31,
+   "d": 381.31
   },
   {
    "q": "VSDC trích bao nhiêu để lập quỹ phòng ngừa rủi ro?",
@@ -165,9 +166,9 @@
     "Dùng để bù đắp rủi ro nghiệp vụ"
    ],
    "m": "Năm phần trăm doanh thu vào quỹ rủi ro.",
-   "b": 387.42,
-   "ch": 392.89,
-   "d": 397.89
+   "b": 391.34,
+   "ch": 396.81,
+   "d": 401.81
   },
   {
    "q": "Vì sao phải đăng ký biện pháp bảo đảm với chứng khoán tại VSDC?",
@@ -177,9 +178,9 @@
     "Nhiều bên cùng nhận bảo đảm: thứ tự thanh toán theo thứ tự xác lập hiệu lực đối kháng"
    ],
    "m": "Đăng ký trước, đòi nợ trước.",
-   "b": 413.21,
-   "ch": 419.74,
-   "d": 424.74
+   "b": 417.13,
+   "ch": 423.66,
+   "d": 428.66
   }
  ]
 });

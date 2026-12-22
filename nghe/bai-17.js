@@ -1,8 +1,8 @@
 (window.BAI=window.BAI||[]).push({
  "ma": "bai-17",
  "ten": "Bài 17: Quản lý nhà nước, giám sát, thanh tra, xử phạt (giáo trình)",
- "dai": 431.96,
- "ket": 399.21,
+ "dai": 438.16,
+ "ket": 405.41,
  "cau": [
   {
    "q": "Uỷ ban Chứng khoán Nhà nước được thành lập khi nào, theo văn bản nào?",
@@ -42,9 +42,9 @@
    "q": "Một cuộc thanh tra chuyên ngành chứng khoán kéo dài tối đa bao lâu?",
    "a": [
     "Không quá 45 ngày",
-    "Trường hợp phức tạp có thể kéo dài hơn theo Luật Thanh tra"
+    "Trường hợp phức tạp có thể kéo dài hơn, nhưng không quá 70 ngày"
    ],
-   "m": "Bốn mươi lăm ngày, phức tạp thì gia hạn.",
+   "m": "Bốn mươi lăm ngày, phức tạp thì bảy mươi.",
    "b": 90.64,
    "ch": 95.55,
    "d": 100.55
@@ -56,9 +56,9 @@
     "Đối tượng thanh tra phải cung cấp kịp thời, đầy đủ, chính xác tài liệu và chịu trách nhiệm"
    ],
    "m": "Không có quyết định thì không đoàn nào vào.",
-   "b": 111.7,
-   "ch": 115.51,
-   "d": 120.51
+   "b": 112.18,
+   "ch": 115.99,
+   "d": 120.99
   },
   {
    "q": "Thời hiệu xử phạt vi phạm hành chính về chứng khoán tính từ đâu?",
@@ -69,9 +69,9 @@
     "Quá thời hạn thì không bị xử phạt"
    ],
    "m": "Hai năm, tính từ lúc dừng hoặc lúc phát hiện.",
-   "b": 137.36,
-   "ch": 142.27,
-   "d": 147.27
+   "b": 137.84,
+   "ch": 142.75,
+   "d": 147.75
   },
   {
    "q": "Mức phạt tiền của tổ chức so với cá nhân cho cùng hành vi?",
@@ -80,9 +80,9 @@
     "Một hành vi đã bị lập biên bản thì chỉ bị xử phạt 1 lần"
    ],
    "m": "Tổ chức gấp đôi, một hành vi một lần.",
-   "b": 163.25,
-   "ch": 167.79,
-   "d": 172.79
+   "b": 163.73,
+   "ch": 168.27,
+   "d": 173.27
   },
   {
    "q": "Hình thức phạt cảnh cáo áp dụng khi nào?",
@@ -92,9 +92,9 @@
     "Có tình tiết giảm nhẹ"
    ],
    "m": "Nhẹ, lần đầu, có giảm nhẹ mới cảnh cáo.",
-   "b": 184.61,
-   "ch": 188.17,
-   "d": 193.17
+   "b": 185.09,
+   "ch": 188.65,
+   "d": 193.65
   },
   {
    "q": "Đình chỉ giao dịch chứng khoán và tước quyền sử dụng chứng chỉ hành nghề kéo dài bao lâu?",
@@ -104,9 +104,9 @@
     "Tước quyền sử dụng chứng chỉ hành nghề, giấy chứng nhận văn phòng đại diện: từ 1 tháng đến 24 tháng"
    ],
    "m": "Đình chỉ mười hai, tước hai mươi bốn.",
-   "b": 204.11,
-   "ch": 210.35,
-   "d": 215.35
+   "b": 204.59,
+   "ch": 210.83,
+   "d": 215.83
   },
   {
    "q": "Chánh Thanh tra Uỷ ban Chứng khoán được phạt tiền tối đa bao nhiêu? ⚠",
@@ -116,9 +116,9 @@
     "Đề cũ của lớp ghi 50 triệu cho cá nhân; tài liệu mới theo Nghị định 306 ghi mức cao hơn (2,4 tỷ và 1,2 tỷ): cần hỏi lại xem đề theo văn bản nào"
    ],
    "m": "Giáo trình: một trăm và năm mươi triệu.",
-   "b": 235.56,
-   "ch": 240.72,
-   "d": 245.72
+   "b": 236.04,
+   "ch": 241.2,
+   "d": 246.2
   },
   {
    "q": "Mức phạt tiền hành chính tối đa với vi phạm khác và với thao túng, nội gián?",
@@ -127,9 +127,9 @@
     "Sử dụng thông tin nội bộ, thao túng: tối đa 10 lần khoản thu trái pháp luật với tổ chức, 5 lần với cá nhân"
    ],
    "m": "Ba tỷ và một rưỡi; mười lần và năm lần.",
-   "b": 272.87,
-   "ch": 278.38,
-   "d": 283.38
+   "b": 273.35,
+   "ch": 278.86,
+   "d": 283.86
   },
   {
    "q": "Hình phạt tiền tối đa của cá nhân phạm tội chứng khoán trong Bộ luật Hình sự? (theo giáo trình)",
@@ -139,9 +139,9 @@
     "Công bố thông tin sai lệch (Điều 209): tối đa 2 tỷ đồng"
    ],
    "m": "Năm, bốn, hai tỷ theo thứ tự nặng nhẹ.",
-   "b": 303.95,
-   "ch": 310.32,
-   "d": 315.32
+   "b": 304.43,
+   "ch": 310.8,
+   "d": 315.8
   },
   {
    "q": "Mức tù tối đa của bốn tội chứng khoán?",
@@ -151,21 +151,22 @@
     "Cấm đảm nhiệm chức vụ, hành nghề từ 1 năm đến 5 năm, áp dụng cả 4 tội"
    ],
    "m": "Năm cho tội nhẹ nhất, bảy cho ba tội còn lại.",
-   "b": 338.28,
-   "ch": 341.94,
-   "d": 346.94
+   "b": 338.76,
+   "ch": 342.42,
+   "d": 347.42
   },
   {
    "q": "Pháp nhân thương mại phạm tội chứng khoán bị xử thế nào?",
    "a": [
     "Chỉ 3 tội: Điều 209, 210, 211 (không có Điều 212)",
-    "Phạt tiền, và cấm huy động vốn từ 1 năm đến 3 năm",
+    "Phạt tiền tối đa 10 tỷ đồng với nội gián và thao túng, 5 tỷ đồng với công bố thông tin sai lệch",
+    "Cấm huy động vốn từ 1 năm đến 3 năm",
     "Bộ luật Hình sự 2015 là bộ luật đầu tiên truy cứu trách nhiệm hình sự pháp nhân"
    ],
    "m": "Pháp nhân: ba tội, không dính hai trăm mười hai.",
-   "b": 366.8,
-   "ch": 371.23,
-   "d": 376.23
+   "b": 367.28,
+   "ch": 371.71,
+   "d": 376.71
   }
  ]
 });

@@ -1,8 +1,8 @@
 (window.BAI=window.BAI||[]).push({
  "ma": "bai-12",
  "ten": "Bài 12: Công ty chứng khoán (giáo trình)",
- "dai": 568.8,
- "ket": 536.96,
+ "dai": 579.21,
+ "ket": 547.37,
  "cau": [
   {
    "q": "Vốn điều lệ tối thiểu của từng nghiệp vụ công ty chứng khoán? Làm nhiều nghiệp vụ thì sao?",
@@ -30,11 +30,11 @@
   {
    "q": "Điều kiện của Giám đốc, Tổng giám đốc công ty chứng khoán?",
    "a": [
-    "Có chứng chỉ hành nghề kinh doanh chứng khoán do UBCKNN cấp",
+    "Có chứng chỉ hành nghề phân tích tài chính hoặc chứng chỉ hành nghề quản lý quỹ",
     "Kinh nghiệm chuyên môn tối thiểu 2 năm trong tài chính, ngân hàng, chứng khoán, bảo hiểm hoặc kế toán, đầu tư của doanh nghiệp",
     "Không bị xử phạt hành chính về chứng khoán trong 6 tháng gần nhất"
    ],
-   "m": "Chứng chỉ, hai năm nghề, sáu tháng sạch.",
+   "m": "Chứng chỉ phân tích hoặc quản lý quỹ, hai năm nghề, sáu tháng sạch.",
    "b": 67.85,
    "ch": 72.05,
    "d": 77.05
@@ -47,20 +47,21 @@
     "Tổ chức góp vốn đang kinh doanh có lãi 2 năm liền trước, không lỗ luỹ kế, báo cáo tài chính năm gần nhất kiểm toán chấp nhận toàn bộ"
    ],
    "m": "Sáu mươi lăm tổ chức, ba mươi tài chính.",
-   "b": 99.07,
-   "ch": 103.41,
-   "d": 108.41
+   "b": 101.79,
+   "ch": 106.13,
+   "d": 111.13
   },
   {
-   "q": "Tổ chức nước ngoài được sở hữu tối đa bao nhiêu công ty chứng khoán?",
+   "q": "Nhà đầu tư nước ngoài được sở hữu tối đa bao nhiêu phần trăm vốn công ty chứng khoán?",
    "a": [
     "Tổ chức nước ngoài hoạt động trong lĩnh vực chứng khoán, ngân hàng, bảo hiểm được góp vốn, mua đến 100% vốn điều lệ",
+    "Tổ chức, cá nhân nước ngoài khác: tối đa 49% vốn điều lệ",
     "Nhiều thị trường phát triển (Mỹ, Hồng Kông, Pháp) không hạn chế bên nước ngoài"
    ],
-   "m": "Nước ngoài chuyên ngành được sở hữu trọn.",
-   "b": 132.8,
-   "ch": 137.87,
-   "d": 142.87
+   "m": "Chuyên ngành được sở hữu trọn, còn lại bốn mươi chín phần trăm.",
+   "b": 135.52,
+   "ch": 141.48,
+   "d": 146.48
   },
   {
    "q": "Hai điều cấm công ty chứng khoán đối với khách hàng về lợi nhuận và thông tin?",
@@ -69,9 +70,9 @@
     "Không tiết lộ thông tin khách hàng, trừ khi khách đồng ý hoặc cơ quan nhà nước yêu cầu"
    ],
    "m": "Không hứa lãi, không bán tin khách.",
-   "b": 161.54,
-   "ch": 166.89,
-   "d": 171.89
+   "b": 171.95,
+   "ch": 177.3,
+   "d": 182.3
   },
   {
    "q": "Ưu tiên lệnh và tách bạch trong công ty chứng khoán?",
@@ -81,9 +82,9 @@
     "Tách văn phòng, nhân sự, dữ liệu giữa các bộ phận để tránh xung đột lợi ích"
    ],
    "m": "Khách trước, công ty sau.",
-   "b": 189.44,
-   "ch": 193.49,
-   "d": 198.49
+   "b": 199.85,
+   "ch": 203.9,
+   "d": 208.9
   },
   {
    "q": "Hai hình thức bảo lãnh phát hành thường gặp?",
@@ -93,9 +94,9 @@
     "Pháp luật Việt Nam: cam kết nhận mua một phần hoặc toàn bộ chứng khoán của tổ chức phát hành để bán lại"
    ],
    "m": "Cố gắng thì cứ bán, tất cả hoặc không thì phải đủ.",
-   "b": 218.64,
-   "ch": 222.24,
-   "d": 227.24
+   "b": 229.05,
+   "ch": 232.65,
+   "d": 237.65
   },
   {
    "q": "Nghiệp vụ phái sinh: vốn của công ty chứng khoán?",
@@ -106,9 +107,9 @@
     "Nhân sự: tối thiểu 5 nhân viên cho mỗi hoạt động phái sinh"
    ],
    "m": "Tám trăm, sáu trăm, hai trăm năm mươi.",
-   "b": 250.86,
-   "ch": 254.93,
-   "d": 259.93
+   "b": 261.27,
+   "ch": 265.34,
+   "d": 270.34
   },
   {
    "q": "Điều kiện tài chính để làm phái sinh?",
@@ -118,9 +119,9 @@
     "Cung cấp dịch vụ bù trừ, thanh toán phái sinh: tỷ lệ vốn khả dụng tối thiểu 260%"
    ],
    "m": "Hai trăm hai mươi, hai trăm sáu mươi.",
-   "b": 283.17,
-   "ch": 286.43,
-   "d": 291.43
+   "b": 293.58,
+   "ch": 296.84,
+   "d": 301.84
   },
   {
    "q": "Giao dịch ký quỹ: mỗi nhà đầu tư mở mấy tài khoản ký quỹ tại một công ty chứng khoán?",
@@ -130,9 +131,9 @@
     "Luật 2019 cho phép ứng trước tiền bán chứng khoán"
    ],
    "m": "Một nhà đầu tư, một tài khoản ký quỹ.",
-   "b": 313.74,
-   "ch": 319.95,
-   "d": 324.95
+   "b": 324.15,
+   "ch": 330.36,
+   "d": 335.36
   },
   {
    "q": "Ủy thác quản lý tài khoản: khi nào công ty chứng khoán phải báo khách?",
@@ -142,9 +143,9 @@
     "Hợp đồng ủy thác thoả thuận khối lượng tối đa và giá trị tối đa mỗi lệnh"
    ],
    "m": "Còn dưới một phần tư thì báo trong hai mươi bốn giờ.",
-   "b": 343.98,
-   "ch": 349.09,
-   "d": 354.09
+   "b": 354.39,
+   "ch": 359.5,
+   "d": 364.5
   },
   {
    "q": "Mức vốn khả dụng và báo cáo khi giảm?",
@@ -155,9 +156,9 @@
     "Dưới 120%: báo cáo hằng ngày"
    ],
    "m": "Một trăm tám mươi, một trăm năm mươi, một trăm hai mươi.",
-   "b": 373.64,
-   "ch": 377.38,
-   "d": 382.38
+   "b": 384.05,
+   "ch": 387.79,
+   "d": 392.79
   },
   {
    "q": "Những giới hạn đầu tư và nợ của công ty chứng khoán?",
@@ -168,9 +169,9 @@
     "Cùng người liên quan không đầu tư từ 5% vốn điều lệ công ty chứng khoán khác"
    ],
    "m": "Nửa vốn mua sắm, năm lần nợ, bảy mươi phần trăm trái phiếu.",
-   "b": 405.86,
-   "ch": 410.11,
-   "d": 415.11
+   "b": 416.27,
+   "ch": 420.52,
+   "d": 425.52
   },
   {
    "q": "Hạn chế đối với cổ đông công ty chứng khoán?",
@@ -180,9 +181,9 @@
     "Cổ đông từ 10% và người liên quan không sở hữu trên 5% công ty chứng khoán khác"
    ],
    "m": "Ba năm khoá, mười phần trăm báo trong hai bốn giờ, năm phần trăm công ty khác.",
-   "b": 440.08,
-   "ch": 444.13,
-   "d": 449.13
+   "b": 450.49,
+   "ch": 454.54,
+   "d": 459.54
   },
   {
    "q": "Công ty chứng khoán trích lập quỹ nào từ lợi nhuận?",
@@ -191,9 +192,9 @@
     "Quỹ dự phòng tài chính và rủi ro nghiệp vụ: cũng trích đến khi bằng 10% vốn điều lệ"
    ],
    "m": "Hai quỹ, cùng trần mười phần trăm vốn điều lệ.",
-   "b": 478.68,
-   "ch": 482.97,
-   "d": 487.97
+   "b": 489.09,
+   "ch": 493.38,
+   "d": 498.38
   },
   {
    "q": "Giải thể công ty chứng khoán: mốc báo cáo sau quyết định của UBCKNN?",
@@ -202,9 +203,9 @@
     "Trong 5 ngày làm việc sau khi hoàn thành: báo cáo kết quả xử lý hợp đồng"
    ],
    "m": "Mười lăm ngày kế hoạch, năm ngày kết quả.",
-   "b": 508.69,
-   "ch": 514.59,
-   "d": 519.59
+   "b": 519.1,
+   "ch": 525.0,
+   "d": 530.0
   }
  ]
 });
