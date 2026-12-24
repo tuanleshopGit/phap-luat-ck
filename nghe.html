@@ -51,7 +51,7 @@ main{padding-bottom:190px}
 <script src="nghe/bai-04.js?v=1"></script>
 <script src="nghe/bai-05.js?v=1"></script>
 <script src="nghe/bai-06.js?v=1"></script>
-<script src="nghe/bai-07.js?v=1"></script>
+<script src="nghe/bai-07.js?v=2"></script>
 <script src="nghe/bai-08.js?v=1"></script>
 <script src="nghe/bai-09.js?v=2"></script>
 <script src="nghe/bai-10.js?v=2"></script>
@@ -73,7 +73,7 @@ function mo(x,phat){B=x;C=B.cau;N=C.length;KEY="plck-nghe-"+B.ma;cu="";boLap();l
  [...$("bai").children].forEach((b,i)=>{b.className=BAI[i]===B?"on":"";b.setAttribute("aria-pressed",BAI[i]===B)});
  $("ten").textContent=B.ten;$("keo").max=B.dai;$("tai").href="nghe/"+B.ma+".mp3";
  $("ds").replaceChildren(...C.map((c,k)=>{const b=document.createElement("button");b.textContent=(k+1)+". "+c.q;b.onclick=()=>toi(k,true);return b}));
- $("play").textContent="Nghe";au.src="nghe/"+B.ma+".mp3?v=2";if(phat)au.play();ve()}
+ $("play").textContent="Nghe";au.src="nghe/"+B.ma+".mp3?v=3";if(phat)au.play();ve()}
 // -1 = lời mở đầu, N = phần nhắc lại con số
 const dangO=t=>{if(t>=B.ket)return N;let k=-1;C.forEach((c,i)=>{if(t>=c.b-.05)k=i});return k};
 function toi(k,phat){k=Math.max(0,Math.min(N,k));if(lap>=0){if(k<N)lap=k;else boLap()}au.currentTime=k<N?C[k].b:B.ket;if(phat)au.play();ve()}

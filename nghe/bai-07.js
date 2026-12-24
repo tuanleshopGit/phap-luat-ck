@@ -1,8 +1,8 @@
 (window.BAI=window.BAI||[]).push({
  "ma": "bai-07",
  "ten": "Bài 7: Công ty quản lý quỹ, quỹ đầu tư",
- "dai": 600.38,
- "ket": 554.52,
+ "dai": 597.48,
+ "ket": 551.62,
  "cau": [
   {
    "q": "Công ty quản lý quỹ và quỹ đầu tư chứng khoán khác nhau thế nào? Mấy người bạn góp tiền đầu tư chung có phải quỹ không?",
@@ -30,7 +30,7 @@
   {
    "q": "Lập công ty quản lý quỹ cần vốn điều lệ bao nhiêu, bao nhiêu người có chứng chỉ hành nghề?",
    "a": [
-    "Vốn điều lệ tối thiểu 25 tỷ đồng theo tài liệu của lớp ⚠",
+    "Vốn điều lệ tối thiểu 25 tỷ đồng (khoản 3 Điều 175 Nghị định 155/2020)",
     "Ít nhất 5 nhân viên có chứng chỉ hành nghề quản lý quỹ",
     "Thêm 1 nhân viên tuân thủ"
    ],
@@ -46,9 +46,9 @@
     "Trong đó ngân hàng thương mại, bảo hiểm, công ty chứng khoán giữ từ 30%"
    ],
    "m": "Sáu lăm tổ chức, ba mươi tài chính.",
-   "b": 101.65,
-   "ch": 112.22,
-   "d": 117.22
+   "b": 98.75,
+   "ch": 109.32,
+   "d": 114.32
   },
   {
    "q": "Cổ đông sáng lập là pháp nhân phải có lãi mấy năm? Tổng giám đốc cần mấy năm kinh nghiệm?",
@@ -57,9 +57,9 @@
     "Tổng giám đốc: 4 năm kinh nghiệm, không bị phạt về chứng khoán trong 6 tháng"
    ],
    "m": "Sáng lập lãi hai, giám đốc nghề bốn.",
-   "b": 132.31,
-   "ch": 140.47,
-   "d": 145.47
+   "b": 129.41,
+   "ch": 137.57,
+   "d": 142.57
   },
   {
    "q": "Khi nào công ty quản lý quỹ bắt buộc có kiểm toán nội bộ? Kiểm soát nội bộ thì sao?",
@@ -68,9 +68,9 @@
     "Kiểm toán nội bộ: khi là công ty đại chúng hoặc quản lý quỹ đại chúng"
    ],
    "m": "Kiểm soát thì ai cũng phải có, kiểm toán thì dính đại chúng mới cần.",
-   "b": 163.88,
-   "ch": 171.02,
-   "d": 176.02
+   "b": 160.98,
+   "ch": 168.12,
+   "d": 173.12
   },
   {
    "q": "Tỷ lệ vốn khả dụng dưới bao nhiêu thì bị cảnh báo, kiểm soát, kiểm soát đặc biệt?",
@@ -80,9 +80,9 @@
     "Dưới 120%: kiểm soát đặc biệt"
    ],
    "m": "Mỗi nấc tụt ba mươi: một tám mươi, một năm mươi, một hai mươi.",
-   "b": 193.78,
-   "ch": 202.5,
-   "d": 207.5
+   "b": 190.88,
+   "ch": 199.6,
+   "d": 204.6
   },
   {
    "q": "Bị kiểm soát và kiểm soát đặc biệt: báo cáo bao lâu một lần, kéo dài tối đa mấy tháng?",
@@ -92,9 +92,9 @@
     "Kiểm soát đặc biệt: hằng ngày trước 16 giờ, tối đa 4 tháng"
    ],
    "m": "Càng nặng thì báo cáo càng dày, hạn càng ngắn.",
-   "b": 223.81,
-   "ch": 232.31,
-   "d": 237.31
+   "b": 220.91,
+   "ch": 229.41,
+   "d": 234.41
   },
   {
    "q": "Công ty đang bị kiểm soát, tháng này vốn khả dụng lên 185%. Đã được ra khỏi diện kiểm soát chưa?",
@@ -104,9 +104,9 @@
     "Kỳ báo cáo cuối được kiểm toán chấp thuận"
    ],
    "m": "Khoẻ một tháng chưa tính, khoẻ ba tháng mới ra viện.",
-   "b": 256.59,
-   "ch": 265.32,
-   "d": 270.32
+   "b": 253.69,
+   "ch": 262.42,
+   "d": 267.42
   },
   {
    "q": "Quỹ thành viên có bao nhiêu thành viên, là những ai, vốn tối thiểu bao nhiêu?",
@@ -116,33 +116,33 @@
     "Vốn từ 50 tỷ, không chào bán ra công chúng"
    ],
    "m": "Hai tới chín chín, toàn dân chuyên.",
-   "b": 284.2,
-   "ch": 290.14,
-   "d": 295.14
+   "b": 281.3,
+   "ch": 287.24,
+   "d": 292.24
   },
   {
    "q": "Chào bán được 60 tỷ cho 120 nhà đầu tư, trong đó 30 người là nhà đầu tư chuyên nghiệp. Lập được quỹ đại chúng không?",
    "a": [
     "KHÔNG (với quỹ không phải ETF)",
     "120 trừ 30 người chuyên nghiệp còn 90, chưa đủ 100",
-    "Tiền thì đủ: từ 50 tỷ ⚠"
+    "Tiền thì đủ: từ 50 tỷ (Điều 108 Luật Chứng khoán)"
    ],
    "m": "Trăm người thường, năm mươi tỷ.",
-   "b": 309.66,
-   "ch": 319.77,
-   "d": 324.77
+   "b": 306.76,
+   "ch": 316.87,
+   "d": 321.87
   },
   {
    "q": "Chứng chỉ quỹ đại chúng được phân phối tối đa bao nhiêu ngày? Người mua có ít nhất bao nhiêu ngày để đăng ký?",
    "a": [
-    "Phân phối tối đa 90 ngày, gia hạn thêm tối đa 30 ngày ⚠",
+    "Phân phối tối đa 90 ngày, gia hạn thêm tối đa 30 ngày (khoản 4 Điều 26 Luật Chứng khoán)",
     "Thời hạn đăng ký mua ít nhất 20 ngày",
     "Nộp hồ sơ lập quỹ trong 10 ngày sau khi kết thúc đợt chào bán"
    ],
    "m": "Chín mươi ngày bán, thêm ba mươi.",
-   "b": 341.36,
-   "ch": 348.74,
-   "d": 353.74
+   "b": 338.46,
+   "ch": 345.84,
+   "d": 350.84
   },
   {
    "q": "Muốn rút tiền khỏi quỹ mở và quỹ đóng thì bán cho ai, theo giá nào?",
@@ -151,9 +151,9 @@
     "Quỹ đóng: bán cho nhà đầu tư khác trên sàn, theo giá thị trường"
    ],
    "m": "Mở trả lại quỹ, đóng bán cho nhau.",
-   "b": 369.2,
-   "ch": 376.72,
-   "d": 381.72
+   "b": 366.3,
+   "ch": 373.82,
+   "d": 378.82
   },
   {
    "q": "Thành viên lập quỹ hoán đổi danh mục (ETF) góp vốn bằng gì? Chứng chỉ quỹ có niêm yết không? Ai làm chỉ số?",
@@ -163,9 +163,9 @@
     "Chỉ số do Sở giao dịch chứng khoán xây dựng, như VN30"
    ],
    "m": "Góp rổ, đổi chứng chỉ, lên sàn.",
-   "b": 400.26,
-   "ch": 408.74,
-   "d": 413.74
+   "b": 397.36,
+   "ch": 405.84,
+   "d": 410.84
   },
   {
    "q": "Quỹ nào được góp vốn lập công ty? Quỹ nào không được đầu tư bất động sản: quỹ mở hay quỹ đóng?",
@@ -175,9 +175,9 @@
     "Quỹ đóng: tối đa 10% giá trị tài sản ròng"
    ],
    "m": "Thành viên tự do nhất, quỹ mở không ôm đất.",
-   "b": 428.91,
-   "ch": 436.87,
-   "d": 441.87
+   "b": 426.01,
+   "ch": 433.97,
+   "d": 438.97
   },
   {
    "q": "Quỹ đại chúng có tài sản ròng 100 tỷ. Mua cổ phiếu của 1 công ty được tối đa bao nhiêu tiền?",
@@ -187,9 +187,9 @@
     "Nhóm công ty liên quan: tối đa 30% tài sản ròng"
    ],
    "m": "Mười, hai mươi, ba mươi.",
-   "b": 458.05,
-   "ch": 467.59,
-   "d": 472.59
+   "b": 455.15,
+   "ch": 464.69,
+   "d": 469.69
   },
   {
    "q": "Quỹ trái phiếu và quỹ bất động sản phải để ít nhất bao nhiêu phần trăm vào tài sản chính?",
@@ -198,9 +198,9 @@
     "Quỹ bất động sản: 65% bất động sản, 35% tài sản khác"
    ],
    "m": "Trái phiếu tám mươi, nhà đất sáu lăm.",
-   "b": 491.64,
-   "ch": 499.48,
-   "d": 504.48
+   "b": 488.74,
+   "ch": 496.58,
+   "d": 501.58
   },
   {
    "q": "Thông tư nào về quỹ, thông tư nào về công ty quản lý quỹ?",
@@ -210,9 +210,9 @@
     "Thông tư 91: an toàn tài chính; Thông tư 96: công bố thông tin"
    ],
    "m": "Chín tám là quỹ, chín chín là công ty.",
-   "b": 523.44,
-   "ch": 531.02,
-   "d": 536.02
+   "b": 520.54,
+   "ch": 528.12,
+   "d": 533.12
   }
  ]
 });
