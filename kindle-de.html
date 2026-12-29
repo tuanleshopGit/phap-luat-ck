@@ -1,0 +1,94 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đề thi luật chứng khoán</title><style>
+html,body{height:100%;margin:0}body{background:#fff;color:#000;font-family:sans-serif;overflow:hidden}
+#t{position:absolute;top:0;left:0;right:0;height:11vw;line-height:11vw;padding:0 4vw;border-bottom:3px solid #000;font-size:4.2vw;font-weight:bold}
+#t a{float:right;color:#000;text-decoration:none;border:2px solid #000;line-height:7.4vw;margin-top:1.5vw;padding:0 4vw}
+#g{position:absolute;top:11.5vw;bottom:15vw;left:0;right:0;padding:2vw 5vw;overflow:hidden}
+#w{font-size:12vw;font-weight:bold;line-height:1.15;text-align:center}#i{font-size:5.4vw;text-align:center;margin-bottom:2vw}
+#a{display:block;margin:0 auto;height:54vw;max-width:90vw;object-fit:contain}.mo #a{float:left;height:18vw;width:27vw;margin:0 3vw 1vw 0}
+.mo #w{font-size:8vw;padding-top:.5vw}.mo #n{padding-top:1vw}.mo #n p{margin-bottom:1.3vw}.mo #n .y{font-size:5.2vw;margin-bottom:1vw}.mo #i{margin-bottom:0}#n i{font-style:normal;font-size:3.9vw}#n{clear:both;border-top:2px solid #000;padding-top:2vw;font-size:4.5vw;line-height:1.3}#n .y{font-size:6vw;text-align:center;margin-bottom:2vw}
+#n p{margin:0 0 2vw}#n .m{font-size:3.9vw;border-left:1.2vw solid #000;padding-left:2vw}
+#h{text-align:center;font-size:5vw;margin-top:2vw}
+#d{position:absolute;bottom:0;left:0;right:0;height:14vw;border-top:3px solid #000}
+#d div{float:left;width:50%;height:14vw;line-height:14vw;text-align:center;font-size:5.2vw;font-weight:bold;box-sizing:border-box}#d div+div{background:#000;color:#fff}
+#t a{margin-left:2vw;padding:0 3vw}#c{position:absolute;top:11.5vw;bottom:0;left:0;right:0;background:#fff;padding:1vw 2vw;overflow:auto}
+#c div{float:left;width:31.3%;margin:.6vw 1%;height:7.8vw;line-height:7.4vw;border:2px solid #000;box-sizing:border-box;font-size:3.4vw;text-align:center;white-space:nowrap;overflow:hidden}
+#c div.on{background:#000;color:#fff;font-weight:bold}
+
+#t a{margin-left:2vw;padding:0 3vw}#g{overflow:auto;padding:1.5vw 4vw}#x{line-height:1.25}
+#q{font-size:4.9vw;font-weight:bold;margin-bottom:1.5vw}#x .k{border:2px solid #000;padding:1.3vw 2vw;margin-top:1.4vw;font-size:4.5vw}
+#x .on{background:#000;color:#fff}#x .sai{text-decoration:line-through;border-style:dashed}#x .gi{border-top:2px solid #000;margin-top:2vw;padding-top:1.3vw;font-size:4.2vw}#x .gi p{margin:0 0 1.2vw}
+#d div{width:33.33%}#d #m{background:#fff;color:#000;border-left:2px solid #000}#d #p{background:#000;color:#fff}
+#c h3{clear:both;font-size:4.2vw;margin:0;padding:1.4vw 1% .3vw}#c p{clear:both;margin:0;padding:1vw 1%;font-size:3.9vw;line-height:1.3}
+#c div{width:48%;margin:.45vw 1%;height:7.6vw;line-height:7.2vw;font-size:3.4vw;text-align:left;padding:0 1.5vw}
+#c div.o{width:8%;padding:0;text-align:center;height:8.6vw;line-height:8.2vw}#c div.to{width:98%;height:10vw;line-height:9.6vw;font-size:4.4vw;text-align:center;font-weight:bold}
+</style></head><body><div id="t"><a href="kindle.html">Luật</a><a id="b">Chọn đề</a><span id="s"></span></div>
+<div id="g"><div id="x"></div></div><div id="d"><div id="l">‹ Trước</div><div id="m"></div><div id="p"></div></div><div id="c"></div>
+<script src="de.js"></script><script>
+var G=[['kt','Đề các khoá trước'],['b1','B1 Công ty đại chúng'],['b2','B2 Quản trị công ty'],['b3','B3 Chào bán'],['b4','B4 Công ty CK'],['b5','B5 Giao dịch CK'],['b6','B6 CBTT, lưu ký'],['b7','B7 Quỹ, CTQLQ'],['b8','B8 Thanh tra, xử phạt'],
+['cd1','Chuyên đề 1'],['cb','CĐ8 CBTT'],['ds','Nhận định đúng/sai'],['gt','Giáo trình'],['g09','Bài 9 Quản trị'],['g10','Bài 10 Chào bán'],['g11','Bài 11 Thị trường GD'],['g12','Bài 12 Công ty CK'],['g13','Bài 13 CT quản lý quỹ'],['g14','Bài 14 Quỹ đầu tư'],['g15','Bài 15 Lưu ký, bù trừ'],['g16','Bài 16 CBTT'],['g17','Bài 17 Thanh tra'],['g18','Bài 18 Khiếu nại']];
+// cau de khoa truoc nghi cu hoac dap an con mau thuan (TONG-HOP-DE-2026.md muc 6): luyen thi co ghi chu, thi thu thi bo ra
+var NGHI={A06:'Đề cũ ghi 72 giờ, nay là 24 giờ.',A08:'Đề cũ ghi 7 ngày, nay là 5 ngày làm việc.',A14:'Tỷ lệ nước ngoài 49% có thể đã cũ.',B04:'Mức vốn niêm yết 80 tỷ có thể đã cũ.',B13:'Mức 60% đã cũ. Slide nay: không quá vốn chủ sở hữu và 15 lần (tài sản ngắn hạn trừ nợ ngắn hạn).',C35:'Luật mới có thể thêm điều kiện xếp hạng tín nhiệm, tài sản bảo đảm.',C46:'Người thi 7/2026 kể chọn đáp án này bị sai. Nên hỏi lại cô.'};
+var SO=50,PHUT=60,BO=6,CHU='ABCDEF',M={},KT=[],KH=[],bai=null,kieu='',ds=[],v=0,chon=-1,nhom='',moc=0,hoi=false,i,j;
+function o(x){return document.getElementById(x)}
+function doc(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}function luu(k,x){try{localStorage.setItem(k,JSON.stringify(x))}catch(e){}}
+function bam(s){var h=5381,j;for(j=0;j<s.length;j++)h=((h*33)^s.charCodeAt(j))>>>0;return h.toString(36)}
+function theo(k){return function(a,b){return a[k]<b[k]?-1:a[k]>b[k]?1:0}}
+function ma(x){var r=/mã ([A-Z]\d+)/.exec(x.g);return x.n=='kt'&&r?r[1]:''}
+for(i=0;i<DE.length;i++){var x=DE[i];x.id=bam(x.q+x.c.join('|'));while(M[x.id])x.id+='x';M[x.id]=x;
+for(j=0;j<G.length&&G[j][0]!=x.n;j++);if(j==G.length)G.push([x.n,x.n]);x.t=j;if(!NGHI[ma(x)])(x.n=='kt'?KT:KH).push(x)}
+function ten(g){for(var j=0;j<G.length;j++)if(G[j][0]==g)return G[j][1];return g}
+function saiDs(){return (doc('de-sai')||[]).filter(function(k){return M[k]})}
+function ghiSai(k,sai){var a=saiDs().filter(function(z){return z!=k});if(sai)a.push(k);luu('de-sai',a)}
+function lay(n){return (n=='sai'?saiDs().map(function(k){return M[k]}):DE.filter(function(z){return n=='all'||z.n==n}))}
+function tron(a){a=a.slice();for(var j=a.length-1,k,t;j>0;j--){k=Math.floor(Math.random()*(j+1));t=a[j];a[j]=a[k];a[k]=t}return a}
+// 6 de co dinh khong trung cau: 15 cau de khoa truoc + 35 cau rai deu cac bai. De so 0 = ngau nhien
+function lapDe(n){var a=KT.slice(),b=KH.slice(),r=[],j,kt=15,kh=SO-kt;
+if(!n)a=tron(a).slice(0,kt).concat(tron(b).slice(0,kh));
+else{a.sort(theo('id'));b.sort(function(p,q){return p.t-q.t||theo('id')(p,q)});for(j=0;j<kt*BO&&j<a.length;j++)if(j%BO==n-1)r.push(a[j]);
+for(j=0;j<kh*BO;j++)if(j%BO==n-1)r.push(b[Math.floor(j*b.length/(kh*BO))]);a=r}
+a=n?a.sort(function(p,q){return theo('z')({z:bam(p.id+n)},{z:bam(q.id+n)})}):tron(a);return a.map(function(z){return z.id})}
+function diem(b){var d=0,j;for(j=0;j<b.ds.length;j++)if(M[b.ds[j]]&&b.tl[j]===M[b.ds[j]].d)d++;return d}
+function con(){return Math.max(0,PHUT-Math.floor(bai.giay/60))}
+// dong ho chi chay khi trang dang mo: Kindle ngu hoac sang trang khac thi dung
+function gio(){var n=new Date().getTime();if(kieu=='thi'&&bai&&!bai.xong){bai.giay+=Math.min(30,Math.max(0,(n-moc)/1000));luu('de-thi',bai);if(bai.giay>=PHUT*60){moc=n;return nop()}
+if(o('c').style.display=='none')dau()}moc=n}
+function dau(){o('s').innerHTML=kieu=='thi'?'Câu '+(v+1)+'/'+ds.length+(bai.xong?'':' · '+con()+' phút'):'Câu '+(v+1)+'/'+ds.length;if(o('g').scrollHeight>o('g').clientHeight+1)o('s').innerHTML+=' ▼'}
+function bang(){gio();hoi=false;var s='',j,n,k=doc('de-diem')||{},b=doc('de-thi'),w=saiDs().length;kieu='';
+if(b&&!b.xong)s+='<div class="to on" data-a="tiep">Làm tiếp '+(b.n?'đề '+b.n:'đề ngẫu nhiên')+' (còn '+Math.max(0,PHUT-Math.floor(b.giay/60))+' phút)</div>';
+s+='<h3>THI THỬ: '+SO+' câu, '+PHUT+' phút, đạt từ '+SO/2+' câu</h3>';
+for(j=1;j<=BO;j++)s+='<div data-a="thi" data-n="'+j+'">Đề '+j+(k[j]!=null?' · lần trước '+k[j]+'/'+SO:' · chưa làm')+'</div>';
+s+='<div class="to" data-a="thi" data-n="0">Đề ngẫu nhiên'+(k[0]!=null?' · lần trước '+k[0]+'/'+SO:'')+'</div><h3>LUYỆN ĐỀ: chọn xong có lời giải ngay</h3>';
+if(w)s+='<div class="on" data-a="luyen" data-n="sai">Câu hay sai ('+w+')</div>';
+s+='<div data-a="luyen" data-n="all">Tất cả ('+DE.length+')</div>';
+for(j=0;j<G.length;j++){n=lay(G[j][0]).length;if(n)s+='<div data-a="luyen" data-n="'+G[j][0]+'">'+G[j][1]+' ('+n+')</div>'}
+hien(s);o('s').innerHTML='Đề thi luật'}
+function hien(s){o('c').innerHTML=s;o('c').style.display='';o('c').scrollTop=0}
+function luyen(n){kieu='luyen';nhom=n;ds=lay(n);v=n=='sai'?0:doc('de-vt-'+n)||0;if(v<0||v>=ds.length)v=0;chon=-1;ve()}
+function thi(n){bai={n:n,ds:lapDe(n),tl:[],giay:0,v:0,xong:0};luu('de-thi',bai);moThi()}
+function moThi(){kieu='thi';ds=bai.ds.map(function(k){return M[k]}).filter(function(z){return z});if(ds.length!=bai.ds.length){luu('de-thi',null);bai=null;return bang()}v=bai.v||0;moc=new Date().getTime();ve()}
+function giai(c){var m=ma(c),s;s=m?'Đáp án do học viên khoá trước ghi (mã '+m+'), chưa phải đáp án chính thức.':c.g;
+return (NGHI[m]?'<p><b>⚠ '+NGHI[m]+'</b></p>':'')+'<p>'+s+'</p>'+(c.m?'<p class="m"><b>Mẹo:</b> '+c.m+'</p>':'')}
+function ve(){if(!ds.length)return bang();o('c').style.display='none';var c=ds[v],mo=kieu=='luyen'?chon>=0:bai.xong,ch=kieu=='luyen'?chon:bai.tl[v],s='<div id="q">'+c.q+'</div>',j,z=1,k;
+for(j=0;j<c.c.length;j++){k='k'+(mo?(j==c.d?' on':j===ch?' sai':''):(j===ch?' on':''));s+='<div class="'+k+'" data-c="'+j+'">'+(mo&&j==c.d?'✓ ':'')+CHU.charAt(j)+'. '+c.c[j]+'</div>'}
+if(mo)s+='<div class="gi"><p><b>'+(ch===c.d?'ĐÚNG':ch==null?'BỎ TRỐNG, đáp án '+CHU.charAt(c.d):'SAI, đáp án '+CHU.charAt(c.d))+'</b></p>'+giai(c)+'</div>';
+o('x').innerHTML=s;o('g').scrollTop=0;o('x').style.zoom=1;while(z>.72&&o('g').scrollHeight>o('g').clientHeight+1){z-=.04;o('x').style.zoom=z}dau();
+o('m').innerHTML=kieu=='thi'?(bai.xong?'Kết quả':'Bảng câu'):(c.n=='kt'?'Đề cũ':'');o('p').innerHTML=v==ds.length-1&&kieu=='thi'?(bai.xong?'Kết quả':'Nộp bài'):'Sau ›';
+if(kieu=='thi'){bai.v=v;luu('de-thi',bai)}else luu('de-vt-'+nhom,v)}
+function bangCau(){gio();if(kieu!='thi')return;var s='',j,l=0;for(j=0;j<ds.length;j++){if(bai.tl[j]!=null)l++;s+='<div class="o'+(bai.tl[j]!=null?' on':'')+'" data-a="cau" data-n="'+j+'">'+(j+1)+'</div>'}
+hien('<p>Đã làm <b>'+l+'/'+ds.length+'</b>, còn '+con()+' phút. Ô đen là đã chọn, chạm số để về câu đó.</p>'+s+'<p></p><div class="to'+(hoi?' on':'')+'" data-a="nop">'+(hoi?'Chạm lần nữa để nộp'+(l<ds.length?' (còn '+(ds.length-l)+' câu trống)':''):'Nộp bài')+'</div><div class="to" data-a="ve">Quay lại làm tiếp</div>');o('s').innerHTML='Bảng câu'}
+function nop(){var j,k=doc('de-diem')||{};bai.xong=1;for(j=0;j<ds.length;j++)ghiSai(ds[j].id,bai.tl[j]!==ds[j].d);k[bai.n]=diem(bai);luu('de-diem',k);luu('de-thi',bai);kq()}
+function kq(){var d=diem(bai),n=ds.length,s,j,P=[],a;for(j=0;j<n;j++){a=P[ds[j].t]||(P[ds[j].t]=[0,0]);a[1]++;if(bai.tl[j]===ds[j].d)a[0]++}
+s='<p style="font-size:7vw;font-weight:bold">'+d+'/'+n+': '+(d*2>=n?'ĐẠT':'CHƯA ĐẠT')+'</p><p>'+(d*2<n?'Cần thêm '+(Math.ceil(n/2)-d)+' câu nữa là đạt. ':'Xếp loại: '+(d>=n*.9?'Xuất sắc':d>=n*.8?'Giỏi':d>=n*.7?'Khá':'Trung bình')+'. ')+'Làm hết '+Math.min(PHUT,Math.ceil(bai.giay/60))+' phút.</p><p>Ô có số là câu sai hoặc bỏ trống, chạm để xem lời giải:</p>';
+for(j=0;j<n;j++)if(bai.tl[j]!==ds[j].d)s+='<div class="o" data-a="cau" data-n="'+j+'">'+(j+1)+'</div>';
+s+='<p></p><h3>ĐÚNG THEO PHẦN</h3>';for(j=0;j<G.length;j++)if(P[j])s+='<div data-a="luyen" data-n="'+G[j][0]+'">'+P[j][0]+'/'+P[j][1]+' · '+G[j][1]+'</div>';
+hien(s+'<div class="to" data-a="bang">Về bảng chọn đề</div>');o('s').innerHTML='Kết quả'}
+function di(b){gio();if(kieu=='thi'&&bai.xong&&o('c').style.display!='none')return;var n=v+b;if(kieu=='thi'&&n>=ds.length)return bai.xong?kq():(hoi=false,bangCau());v=(n+ds.length)%ds.length;chon=-1;ve()}
+o('l').onclick=function(){if(kieu=='luyen'||v>0)di(-1)};o('p').onclick=function(){di(1)};
+o('m').onclick=function(){if(kieu=='thi'){if(bai.xong)kq();else{hoi=false;bangCau()}}};
+o('x').onclick=function(e){var t=e.target,k;while(t&&t.id!='x'&&!(t.getAttribute&&t.getAttribute('data-c')))t=t.parentNode;if(!t||t.id=='x')return;k=+t.getAttribute('data-c');
+if(kieu=='luyen'){if(chon>=0)return;chon=k;ghiSai(ds[v].id,k!==ds[v].d);ve()}else if(!bai.xong){gio();if(bai.xong)return;bai.tl[v]=bai.tl[v]===k?null:k;ve()}};
+o('c').onclick=function(e){var a=e.target.getAttribute('data-a'),n=e.target.getAttribute('data-n');
+if(a=='thi')thi(+n);else if(a=='tiep'){bai=doc('de-thi');moThi()}else if(a=='luyen')luyen(n);else if(a=='cau'){v=+n;ve()}else if(a=='ve')ve();else if(a=='bang')bang();else if(a=='nop'){if(hoi)nop();else{hoi=true;bangCau()}}};
+o('b').onclick=function(){bang()};onresize=function(){if(o('c').style.display=='none')ve()};
+setInterval(gio,20000);bang()</script></body></html>
